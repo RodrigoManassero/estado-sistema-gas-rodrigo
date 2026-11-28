@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T01:58:29+00:00",
+  "generated_at": "2026-11-28T20:52:26+00:00",
   "source": "Open-Meteo API (window 2026-10-29 to 2026-11-27 merged with local history)",
   "source_date": "2026-11-27",
   "data": [
@@ -4698,7 +4698,7 @@
         },
         {
           "fecha": "2026-11-17",
-          "temp_max": 26.6,
+          "temp_max": 26.5,
           "temp_min": 19.2,
           "temp_prom": 22.9
         },
@@ -18981,9 +18981,9 @@
         },
         {
           "fecha": "2026-11-17",
-          "temp_max": 28.3,
+          "temp_max": 28.0,
           "temp_min": 19.6,
-          "temp_prom": 24.0
+          "temp_prom": 23.8
         },
         {
           "fecha": "2026-11-18",
@@ -19500,8 +19500,8 @@
         },
         {
           "fecha": "2026-11-17",
-          "temp_max": 25.0,
-          "temp_min": 15.5,
+          "temp_max": 24.7,
+          "temp_min": 15.7,
           "temp_prom": 20.2
         },
         {
@@ -20019,9 +20019,9 @@
         },
         {
           "fecha": "2026-11-17",
-          "temp_max": 26.4,
+          "temp_max": 26.6,
           "temp_min": 15.8,
-          "temp_prom": 21.1
+          "temp_prom": 21.2
         },
         {
           "fecha": "2026-11-18",
@@ -24780,8 +24780,8 @@
         },
         {
           "fecha": "2026-11-17",
-          "temp_max": 20.4,
-          "temp_min": 15.9,
+          "temp_max": 20.3,
+          "temp_min": 15.8,
           "temp_prom": 18.1
         },
         {
@@ -29541,9 +29541,9 @@
         },
         {
           "fecha": "2026-11-17",
-          "temp_max": 15.9,
-          "temp_min": 11.5,
-          "temp_prom": 13.7
+          "temp_max": 15.7,
+          "temp_min": 11.4,
+          "temp_prom": 13.6
         },
         {
           "fecha": "2026-11-18",
@@ -34302,8 +34302,8 @@
         },
         {
           "fecha": "2026-11-17",
-          "temp_max": 27.2,
-          "temp_min": 16.5,
+          "temp_max": 27.3,
+          "temp_min": 16.4,
           "temp_prom": 21.9
         },
         {
@@ -39063,7 +39063,7 @@
         },
         {
           "fecha": "2026-11-17",
-          "temp_max": 25.2,
+          "temp_max": 25.3,
           "temp_min": 20.0,
           "temp_prom": 22.6
         },
