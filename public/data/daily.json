@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:37:54+00:00",
+  "generated_at": "2026-11-29T20:50:24+00:00",
   "source": "Cascada 6 niveles: PS_REAL > RDS > PS_PROJ > CAMMESA_WEEKLY > MODELO > WEATHER_HISTORY",
   "source_date": "2026-12-06",
   "data": [
@@ -52558,7 +52558,7 @@
       "var_linepack_tgs": null,
       "lim_inf_tgs": null,
       "lim_sup_tgs": null,
-      "linepack_tgn": 133.0,
+      "linepack_tgn": 137.84,
       "var_linepack_tgn": null,
       "lim_inf_tgn": null,
       "lim_sup_tgn": null,
@@ -52614,7 +52614,7 @@
       "var_linepack_tgs": null,
       "lim_inf_tgs": null,
       "lim_sup_tgs": null,
-      "linepack_tgn": null,
+      "linepack_tgn": 133.0,
       "var_linepack_tgn": null,
       "lim_inf_tgn": null,
       "lim_sup_tgn": null,
@@ -52645,7 +52645,7 @@
       "origen_dato": "PS_PROYECCION",
       "estado": null,
       "estado_tgs": null,
-      "estado_tgn": null,
+      "estado_tgn": "NORMAL",
       "iny_chile": 0.0,
       "cammesa_gas_est": 22.63,
       "cammesa_gasoil_est": 0.011,
