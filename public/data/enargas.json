@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T00:37:53+00:00",
+  "generated_at": "2026-11-29T21:16:20+00:00",
   "source": "ENARGAS Reporte Diario del Sistema (RDS)",
-  "source_date": "2026-11-28",
+  "source_date": "2026-11-29",
   "data": [
     {
       "fecha": "2024-04-20",
@@ -46754,8 +46754,59 @@
     },
     {
       "fecha": "2026-11-28",
+      "source": "RDS_20261128.pdf",
       "linepack_total": 366.0,
       "linepack_delta": -3.2,
+      "consumo_total_estimado": 94.8,
+      "temperatura_ba": {
+        "min": 22.0,
+        "max": 33.0,
+        "tm": 27.5
+      },
+      "importaciones": {
+        "bolivia": {
+          "programa": 0.0
+        },
+        "chile": {
+          "programa": 0.0
+        },
+        "escobar": {
+          "programa": 0.0
+        },
+        "bahia_blanca": {
+          "programa": 0.0
+        }
+      },
+      "consumos": {
+        "prioritaria": {
+          "programa": 14.4
+        },
+        "usinas": {
+          "programa": 29.1
+        },
+        "industria": {
+          "programa": 35.8
+        },
+        "gnc": {
+          "programa": 6.0
+        },
+        "combustible": {
+          "programa": 3.3
+        }
+      },
+      "exportaciones": {
+        "tgn": {
+          "vol_exportar": 4.0
+        },
+        "tgs": {
+          "vol_exportar": 2.3
+        }
+      }
+    },
+    {
+      "fecha": "2026-11-29",
+      "linepack_total": 368.9,
+      "linepack_delta": 3.0,
       "importaciones": {
         "bolivia": {
           "programa": 0.0,
@@ -46773,7 +46824,7 @@
           "programa": 0.0,
           "proximo_barco": null,
           "prom_mes_prev_year": 0.0,
-          "misma_semana_prev_year": 0.0
+          "misma_semana_prev_year": 0.6
         },
         "bahia_blanca": {
           "programa": 0.0,
@@ -46786,70 +46837,70 @@
         "tgn": {
           "vol_exportar": 4.0,
           "prom_mes_2025": 5.4,
-          "misma_semana_2025": 5.9
+          "misma_semana_2025": 5.0
         },
         "tgs": {
           "vol_exportar": 2.3,
           "prom_mes_2025": 2.5,
-          "misma_semana_2025": 2.5
+          "misma_semana_2025": 2.4
         }
       },
       "consumos": {
         "prioritaria": {
-          "programa": 14.4,
+          "programa": 13.7,
           "prom_mes_2025": 21.4,
-          "misma_semana_2025": 18.0
+          "misma_semana_2025": 17.2
         },
         "usinas": {
-          "programa": 29.1,
+          "programa": 31.0,
           "prom_mes_2025": 29.7,
-          "misma_semana_2025": 39.2
+          "misma_semana_2025": 47.1
         },
         "industria": {
-          "programa": 35.8,
+          "programa": 37.1,
           "prom_mes_2025": 33.5,
-          "misma_semana_2025": 32.8
+          "misma_semana_2025": 33.7
         },
         "gnc": {
-          "programa": 6.0,
+          "programa": 5.1,
           "prom_mes_2025": 5.4,
-          "misma_semana_2025": 5.4
+          "misma_semana_2025": 5.5
         },
         "combustible": {
           "programa": 3.3,
           "prom_mes_2025": 2.7,
-          "misma_semana_2025": 2.2
+          "misma_semana_2025": 3.1
         }
       },
-      "consumo_total_estimado": 94.8,
+      "consumo_total_estimado": 96.6,
       "temperatura_ba": {
-        "min": 22.0,
-        "max": 33.0,
+        "min": 21.0,
+        "max": 34.0,
         "tm": 27.5,
         "tm_2025": 20.7,
-        "tm_misma_semana": 22.4
+        "tm_misma_semana": 25.2
       },
       "forecast_temp_ba": [
         {
-          "fecha": "2026-12-02",
-          "min": 16.0,
-          "max": 27.0,
-          "tm": 21.5
-        },
-        {
           "fecha": "2026-12-03",
-          "min": 15.0,
+          "min": 14.0,
           "max": 24.0,
-          "tm": 19.5
+          "tm": 19.0
         },
         {
           "fecha": "2026-12-04",
-          "min": 17.0,
-          "max": 28.0,
-          "tm": 22.5
+          "min": 18.0,
+          "max": 29.0,
+          "tm": 23.5
+        },
+        {
+          "fecha": "2026-12-05",
+          "min": 20.0,
+          "max": 30.0,
+          "tm": 25.0
         }
       ],
-      "source": "RDS_20261128.pdf"
+      "source": "RDS_20261129.pdf"
     }
   ],
   "issues": []
