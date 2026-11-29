@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T22:30:07+00:00",
-  "source": "Open-Meteo API (window 2026-10-29 to 2026-11-27 merged with local history)",
-  "source_date": "2026-11-27",
+  "generated_at": "2026-11-29T00:37:38+00:00",
+  "source": "Open-Meteo API (window 2026-10-30 to 2026-11-28 merged with local history)",
+  "source_date": "2026-11-28",
   "data": [
     {
       "id": "ba",
@@ -4761,6 +4761,12 @@
           "temp_max": 29.8,
           "temp_min": 19.5,
           "temp_prom": 24.6
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 32.0,
+          "temp_min": 21.2,
+          "temp_prom": 26.6
         }
       ]
     },
@@ -9522,6 +9528,12 @@
           "temp_max": 30.7,
           "temp_min": 18.1,
           "temp_prom": 24.4
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 31.5,
+          "temp_min": 18.1,
+          "temp_prom": 24.8
         }
       ]
     },
@@ -14283,6 +14295,12 @@
           "temp_max": 27.6,
           "temp_min": 15.4,
           "temp_prom": 21.5
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 30.0,
+          "temp_min": 15.9,
+          "temp_prom": 22.9
         }
       ]
     },
@@ -19044,6 +19062,12 @@
           "temp_max": 30.2,
           "temp_min": 20.1,
           "temp_prom": 25.1
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 31.7,
+          "temp_min": 18.2,
+          "temp_prom": 24.9
         }
       ]
     },
@@ -19563,6 +19587,12 @@
           "temp_max": 31.8,
           "temp_min": 18.2,
           "temp_prom": 25.0
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 30.8,
+          "temp_min": 20.0,
+          "temp_prom": 25.4
         }
       ]
     },
@@ -20082,6 +20112,12 @@
           "temp_max": 35.1,
           "temp_min": 21.0,
           "temp_prom": 28.1
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 34.7,
+          "temp_min": 19.1,
+          "temp_prom": 26.9
         }
       ]
     },
@@ -24843,6 +24879,12 @@
           "temp_max": 36.0,
           "temp_min": 21.2,
           "temp_prom": 28.6
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 35.1,
+          "temp_min": 20.6,
+          "temp_prom": 27.9
         }
       ]
     },
@@ -29604,6 +29646,12 @@
           "temp_max": 25.3,
           "temp_min": 9.8,
           "temp_prom": 17.6
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 26.9,
+          "temp_min": 7.7,
+          "temp_prom": 17.3
         }
       ]
     },
@@ -34365,6 +34413,12 @@
           "temp_max": 24.7,
           "temp_min": 14.7,
           "temp_prom": 19.7
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 27.1,
+          "temp_min": 13.9,
+          "temp_prom": 20.5
         }
       ]
     },
@@ -39126,6 +39180,12 @@
           "temp_max": 27.1,
           "temp_min": 17.1,
           "temp_prom": 22.1
+        },
+        {
+          "fecha": "2026-11-28",
+          "temp_max": 30.4,
+          "temp_min": 17.2,
+          "temp_prom": 23.8
         }
       ]
     }
