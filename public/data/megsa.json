@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:22:56+00:00",
+  "generated_at": "2026-12-01T03:47:22+00:00",
   "source": "MEGSA public API (megsa.ar/api)",
   "source_date": null,
   "data": {
@@ -10,13 +10,13 @@
         "series": "NATURAL_GAS_USD",
         "seriesDescription": "futures",
         "units": "USD/MMbtu",
-        "currentPrice": 3.49,
-        "currentPeriod": "2026-11-27T00:00:00",
-        "previousPrice": null,
+        "currentPrice": 3.41,
+        "currentPeriod": "2026-11-30T00:00:00",
+        "previousPrice": 3.49,
         "previousPeriod": null,
-        "nominalDifference": null,
-        "percentageDifference": null,
-        "lastUpdated": "2026-11-27T19:50:03.6520908",
+        "nominalDifference": -0.08,
+        "percentageDifference": -2.29,
+        "lastUpdated": "2026-11-30T19:50:04.0367515",
         "marketType": "Gas",
         "displayName": "NAT GAS"
       },
@@ -26,13 +26,13 @@
         "series": "DUTCH_TTF_EUR",
         "seriesDescription": "spot_price",
         "units": "€/MWh",
-        "currentPrice": 84.85,
-        "currentPeriod": "2026-11-27T00:00:00",
-        "previousPrice": 87.55,
+        "currentPrice": 85.31,
+        "currentPeriod": "2026-11-30T00:00:00",
+        "previousPrice": 84.85,
         "previousPeriod": null,
-        "nominalDifference": -2.7,
-        "percentageDifference": -3.08,
-        "lastUpdated": "2026-11-27T19:50:04.0896553",
+        "nominalDifference": 0.46,
+        "percentageDifference": 0.54,
+        "lastUpdated": "2026-11-30T19:50:04.5394555",
         "marketType": "Gas",
         "displayName": "TTF GAS Fut"
       },
@@ -42,13 +42,13 @@
         "series": "BRENT_CRUDE_USD",
         "seriesDescription": "spot_price",
         "units": "USD/bbl",
-        "currentPrice": 95.27,
-        "currentPeriod": "2026-11-27T00:00:00",
-        "previousPrice": 96.53,
+        "currentPrice": 90.63,
+        "currentPeriod": "2026-11-30T00:00:00",
+        "previousPrice": 95.27,
         "previousPeriod": null,
-        "nominalDifference": -1.26,
-        "percentageDifference": -1.31,
-        "lastUpdated": "2026-11-27T19:50:03.2505245",
+        "nominalDifference": -4.64,
+        "percentageDifference": -4.87,
+        "lastUpdated": "2026-11-30T19:50:03.5664677",
         "marketType": "Oil",
         "displayName": "BRENT"
       },
@@ -58,13 +58,13 @@
         "series": "WTI_USD",
         "seriesDescription": "spot_price",
         "units": "USD/bbl",
-        "currentPrice": 83.33,
-        "currentPeriod": "2026-11-27T00:00:00",
-        "previousPrice": 84.92,
+        "currentPrice": 82.58,
+        "currentPeriod": "2026-11-30T00:00:00",
+        "previousPrice": 83.08,
         "previousPeriod": null,
-        "nominalDifference": -1.59,
-        "percentageDifference": -1.87,
-        "lastUpdated": "2026-11-27T19:50:02.6819895",
+        "nominalDifference": -0.5,
+        "percentageDifference": -0.6,
+        "lastUpdated": "2026-11-30T19:50:02.9543693",
         "marketType": "Oil",
         "displayName": "WTI"
       }
@@ -72,28 +72,28 @@
     "dolar": {
       "currency": "USD",
       "currencyName": "Dolar U.S.A",
-      "currentPrice": 1625.0,
-      "currentPeriod": "2026-11-27T17:00:00",
-      "previousPrice": 1625.0,
-      "previousPeriod": "2026-11-27T15:01:00",
+      "currentPrice": 1630.0,
+      "currentPeriod": "2026-11-30T17:00:00",
+      "previousPrice": 1630.0,
+      "previousPeriod": "2026-11-30T15:01:00",
       "nominalDifference": 0.0,
       "percentageDifference": 0.0,
-      "lastUpdated": "2026-11-27T17:30:13.2744665",
+      "lastUpdated": "2026-11-30T17:30:13.7685394",
       "marketType": "Dollar",
       "displayName": "DOLAR"
     },
     "rondas": [
       {
+        "id": 446.0,
+        "descripcion": "SUBASTA - PRODUCTORES EN GENERAL Y COMERCIALIZADORAS\r\nPERIODO DE ABASTECIMIENTO: 14/12/2026 al 03/01/2027\r\nFecha de Negociación: 04/12/2026 de 10:00 a 10:30",
+        "publicaDesde": "2026-11-30T00:00:00",
+        "fechaUltimaModificacion": "2026-11-30T10:12:52"
+      },
+      {
         "id": 444.0,
         "descripcion": "SUBASTA ENARSA para INDUSTRIAS, GENERADORAS Y COMERCIALIZADORAS.\r\nPERIODO DE ABASTECIMIENTO: 01/12/2026 – 15/12/2026\r\nFecha de Negociación: 30/11/2026 de 11:00 a 11:30",
         "publicaDesde": "2026-11-27T00:00:00",
         "fechaUltimaModificacion": "2026-11-27T13:44:38"
-      },
-      {
-        "id": 445.0,
-        "descripcion": "SUBASTA - PRODUCTORES EN GENERAL Y COMERCIALIZADORAS\r\nPERIODO DE ABASTECIMIENTO: 14/12/2026 al 03/01/2027\r\nFecha de Negociación: 04/12/2026 de 10:00 a 10:30",
-        "publicaDesde": "2026-11-27T00:00:00",
-        "fechaUltimaModificacion": "2026-11-27T15:31:59"
       },
       {
         "id": 443.0,
@@ -102,7 +102,7 @@
         "fechaUltimaModificacion": "2026-11-27T13:40:59"
       }
     ],
-    "fetched_at": "2026-11-30T01:22:56+00:00"
+    "fetched_at": "2026-12-01T03:47:22+00:00"
   },
   "errors": null
 }
