@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:12:05+00:00",
+  "generated_at": "2026-12-02T13:15:29+00:00",
   "source": "TGN ABII — Estado del Sistema",
   "source_date": "02/12/2026",
   "data": [
@@ -1949,10 +1949,10 @@
     },
     {
       "Día Operativo": "Tue Dec 01 00:00:00 ART 2026",
-      "Actual": "133000000",
+      "Actual": "128835660",
       "Equilibrio": "133000000",
-      "Desbalance del sistema": "0",
-      "Desbalance porcentual": "0.0",
+      "Desbalance del sistema": "4164340",
+      "Desbalance porcentual": "4.54",
       "Estado": "NORMAL",
       "fecha": "2026-12-01"
     },
