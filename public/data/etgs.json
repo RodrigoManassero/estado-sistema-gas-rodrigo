@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T20:11:32+00:00",
+  "generated_at": "2026-12-04T12:03:36+00:00",
   "source": "TGS — Síntesis del Estado Operativo (ETGS)",
-  "source_date": "2026-12-02",
+  "source_date": "2026-12-03",
   "data": [
     {
       "generado_at": "2026-04-03T08:17:23",
@@ -3806,6 +3806,21 @@
       "pcs_troncal": 9330,
       "pcs_paralelo": 9466,
       "source": "ETGS_20261202.pdf"
+    },
+    {
+      "generado_at": "2026-12-04T08:22:09",
+      "fecha": "2026-12-03",
+      "linepack_tgs_dia_anterior": 232.73,
+      "linepack_tgs_dia_actual": 236.19,
+      "linepack_tgs_variacion": 3.46,
+      "estado": "Normal",
+      "motivo": null,
+      "pcs_san_martin": 9521,
+      "pcs_neuba_1": 10035,
+      "pcs_neuba_2": 10600,
+      "pcs_troncal": 9301,
+      "pcs_paralelo": 9412,
+      "source": "ETGS_20261203.pdf"
     }
   ],
   "issues": []
