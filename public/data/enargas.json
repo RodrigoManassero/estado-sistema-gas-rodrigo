@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T20:11:30+00:00",
+  "generated_at": "2026-12-04T14:23:39+00:00",
   "source": "ENARGAS Reporte Diario del Sistema (RDS)",
-  "source_date": "2026-12-03",
+  "source_date": "2026-12-04",
   "data": [
     {
       "fecha": "2024-04-20",
@@ -47009,8 +47009,59 @@
     },
     {
       "fecha": "2026-12-03",
+      "source": "RDS_20261203.pdf",
       "linepack_total": 368.0,
       "linepack_delta": 6.7,
+      "consumo_total_estimado": 104.5,
+      "temperatura_ba": {
+        "min": 10.0,
+        "max": 24.0,
+        "tm": 17.0
+      },
+      "importaciones": {
+        "bolivia": {
+          "programa": 0.0
+        },
+        "chile": {
+          "programa": 0.0
+        },
+        "escobar": {
+          "programa": 0.0
+        },
+        "bahia_blanca": {
+          "programa": 0.0
+        }
+      },
+      "consumos": {
+        "prioritaria": {
+          "programa": 21.6
+        },
+        "usinas": {
+          "programa": 28.0
+        },
+        "industria": {
+          "programa": 36.6
+        },
+        "gnc": {
+          "programa": 6.1
+        },
+        "combustible": {
+          "programa": 3.4
+        }
+      },
+      "exportaciones": {
+        "tgn": {
+          "vol_exportar": 6.3
+        },
+        "tgs": {
+          "vol_exportar": 2.4
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-04",
+      "linepack_total": 374.3,
+      "linepack_delta": 6.3,
       "importaciones": {
         "bolivia": {
           "programa": 0.0,
@@ -47039,24 +47090,24 @@
       },
       "exportaciones": {
         "tgn": {
-          "vol_exportar": 6.3,
+          "vol_exportar": 4.1,
           "prom_mes_2025": 4.9,
           "misma_semana_2025": 5.0
         },
         "tgs": {
-          "vol_exportar": 2.4,
+          "vol_exportar": 2.5,
           "prom_mes_2025": 1.5,
           "misma_semana_2025": 2.4
         }
       },
       "consumos": {
         "prioritaria": {
-          "programa": 21.6,
+          "programa": 20.1,
           "prom_mes_2025": 16.3,
           "misma_semana_2025": 17.2
         },
         "usinas": {
-          "programa": 28.0,
+          "programa": 22.1,
           "prom_mes_2025": 45.8,
           "misma_semana_2025": 47.1
         },
@@ -47066,45 +47117,63 @@
           "misma_semana_2025": 33.7
         },
         "gnc": {
-          "programa": 6.1,
+          "programa": 6.5,
           "prom_mes_2025": 5.4,
           "misma_semana_2025": 5.5
         },
         "combustible": {
-          "programa": 3.4,
+          "programa": 3.6,
           "prom_mes_2025": 3.2,
           "misma_semana_2025": 3.1
         }
       },
-      "consumo_total_estimado": 104.5,
+      "consumo_total_estimado": 95.5,
       "temperatura_ba": {
-        "min": 10.0,
-        "max": 24.0,
-        "tm": 17.0,
+        "min": 14.0,
+        "max": 30.0,
+        "tm": 22.0,
         "tm_2025": 25.9,
         "tm_misma_semana": 25.2
       },
       "forecast_temp_ba": [
         {
+          "fecha": "2026-12-05",
+          "min": 20.0,
+          "max": 31.0,
+          "tm": 25.5
+        },
+        {
+          "fecha": "2026-12-06",
+          "min": 21.0,
+          "max": 30.0,
+          "tm": 25.5
+        },
+        {
           "fecha": "2026-12-07",
-          "min": 22.0,
-          "max": 35.0,
-          "tm": 28.5
+          "min": 23.0,
+          "max": 33.0,
+          "tm": 28.0
         },
         {
           "fecha": "2026-12-08",
-          "min": 23.0,
-          "max": 32.0,
-          "tm": 27.5
+          "min": 20.0,
+          "max": 28.0,
+          "tm": 24.0
         },
         {
           "fecha": "2026-12-09",
-          "min": 24.0,
-          "max": 33.0,
-          "tm": 28.5
+          "min": 22.0,
+          "max": 27.0,
+          "tm": 24.5
+        },
+        {
+          "fecha": "2026-12-10",
+          "min": 20.0,
+          "max": 29.0,
+          "tm": 24.5
         }
       ],
-      "source": "RDS_20261203.pdf"
+      "source": "RDS_20261204.pdf"
     }
   ],
   "issues": []

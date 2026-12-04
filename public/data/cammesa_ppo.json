@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T20:11:29+00:00",
+  "generated_at": "2026-12-04T14:23:38+00:00",
   "source": "CAMMESA PPO — Consumo Combustibles (aggregated per day)",
-  "source_date": "2026-12-02",
+  "source_date": "2026-12-03",
   "data": [
     {
       "fecha": "2026-01-20",
@@ -3265,6 +3265,19 @@
       "gen_gasoil_mwh": 28.0,
       "plants_counted": 239,
       "source": "Parte_021226.xlsx"
+    },
+    {
+      "fecha": "2026-12-03",
+      "gas_mmm3": 30.533,
+      "carbon_tn": 0.0,
+      "fueloil_tn": 0.0,
+      "gasoil_m3": 20.8,
+      "gen_gas_mwh": 151471.0,
+      "gen_carbon_mwh": 0.0,
+      "gen_fueloil_mwh": 0.0,
+      "gen_gasoil_mwh": 71.0,
+      "plants_counted": 239,
+      "source": "Parte_031226.xlsx"
     }
   ],
   "failures": []
