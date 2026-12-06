@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T22:48:01+00:00",
+  "generated_at": "2026-12-06T23:47:46+00:00",
   "source": "TGS — Síntesis del Estado Operativo (ETGS)",
-  "source_date": "2026-12-04",
+  "source_date": "2026-12-05",
   "data": [
     {
       "generado_at": "2026-04-03T08:17:23",
@@ -3836,6 +3836,21 @@
       "pcs_troncal": 9459,
       "pcs_paralelo": 9532,
       "source": "ETGS_20261204.pdf"
+    },
+    {
+      "generado_at": "2026-12-06T08:52:23",
+      "fecha": "2026-12-05",
+      "linepack_tgs_dia_anterior": 235.32,
+      "linepack_tgs_dia_actual": 234.62,
+      "linepack_tgs_variacion": -0.7,
+      "estado": "Alerta",
+      "motivo": "Sistema en ALERTA por alto",
+      "pcs_san_martin": 9540,
+      "pcs_neuba_1": 9827,
+      "pcs_neuba_2": 10606,
+      "pcs_troncal": 9473,
+      "pcs_paralelo": 9474,
+      "source": "ETGS_20261205.pdf"
     }
   ],
   "issues": []
