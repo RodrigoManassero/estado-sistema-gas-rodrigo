@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:56:35+00:00",
+  "generated_at": "2026-12-08T05:02:23+00:00",
   "source": "Open-Meteo API (window 2026-11-08 to 2026-12-07 merged with local history)",
   "source_date": "2026-12-07",
   "data": [
@@ -14400,8 +14400,8 @@
         },
         {
           "fecha": "2026-11-27",
-          "temp_max": 27.6,
-          "temp_min": 15.4,
+          "temp_max": 27.4,
+          "temp_min": 15.6,
           "temp_prom": 21.5
         },
         {
@@ -19800,8 +19800,8 @@
         },
         {
           "fecha": "2026-11-27",
-          "temp_max": 31.8,
-          "temp_min": 18.2,
+          "temp_max": 31.7,
+          "temp_min": 18.4,
           "temp_prom": 25.0
         },
         {
@@ -20380,8 +20380,8 @@
         {
           "fecha": "2026-11-27",
           "temp_max": 35.1,
-          "temp_min": 21.0,
-          "temp_prom": 28.1
+          "temp_min": 21.4,
+          "temp_prom": 28.2
         },
         {
           "fecha": "2026-11-28",
@@ -25200,9 +25200,9 @@
         },
         {
           "fecha": "2026-11-27",
-          "temp_max": 36.0,
+          "temp_max": 36.2,
           "temp_min": 21.2,
-          "temp_prom": 28.6
+          "temp_prom": 28.7
         },
         {
           "fecha": "2026-11-28",
@@ -30022,7 +30022,7 @@
         {
           "fecha": "2026-11-27",
           "temp_max": 25.3,
-          "temp_min": 9.8,
+          "temp_min": 9.9,
           "temp_prom": 17.6
         },
         {
@@ -34842,9 +34842,9 @@
         },
         {
           "fecha": "2026-11-27",
-          "temp_max": 24.7,
-          "temp_min": 14.7,
-          "temp_prom": 19.7
+          "temp_max": 24.4,
+          "temp_min": 14.6,
+          "temp_prom": 19.5
         },
         {
           "fecha": "2026-11-28",
@@ -39663,9 +39663,9 @@
         },
         {
           "fecha": "2026-11-27",
-          "temp_max": 27.1,
-          "temp_min": 17.1,
-          "temp_prom": 22.1
+          "temp_max": 26.8,
+          "temp_min": 17.2,
+          "temp_prom": 22.0
         },
         {
           "fecha": "2026-11-28",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:56:39+00:00",
+  "generated_at": "2026-12-08T05:02:27+00:00",
   "source": "MEGSA public API (megsa.ar/api)",
   "source_date": null,
   "data": {
@@ -90,7 +90,7 @@
         "fechaUltimaModificacion": "2026-11-30T10:12:52"
       }
     ],
-    "fetched_at": "2026-12-08T02:56:39+00:00"
+    "fetched_at": "2026-12-08T05:02:27+00:00"
   },
   "errors": null
 }

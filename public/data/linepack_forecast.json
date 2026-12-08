@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:56:53+00:00",
+  "generated_at": "2026-12-08T05:02:37+00:00",
   "source": "Reversión a la media del nivel (k por backtest)",
   "source_date": "2026-12-04",
   "data": {
@@ -20,7 +20,6 @@
       {
         "fecha": "2026-12-07",
         "linepack_total_est": 367.55,
-        "temp_prom": 26.1,
         "linepack_tgn_est": 133.42,
         "linepack_tgs_est": 234.37
       },
@@ -114,6 +113,13 @@
         "temp_prom": 25.4,
         "linepack_tgn_est": 136.23,
         "linepack_tgs_est": 233.57
+      },
+      {
+        "fecha": "2026-12-21",
+        "linepack_total_est": 367.1,
+        "temp_prom": 21.9,
+        "linepack_tgn_est": 136.32,
+        "linepack_tgs_est": 233.54
       }
     ],
     "model": {

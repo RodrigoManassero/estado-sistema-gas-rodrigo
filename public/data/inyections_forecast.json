@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:56:53Z",
+  "generated_at": "2026-12-08T05:02:37Z",
   "source": "Injections Forecast Model",
   "last_ps_date": "2026-12-08",
   "historical_weights": {
@@ -10,7 +10,7 @@
     "chile": 0.0,
     "escobar": 0.0
   },
-  "total_records": 12,
+  "total_records": 13,
   "data": [
     {
       "fecha": "2026-12-09",
@@ -190,6 +190,21 @@
       "iny_chile": 0.0,
       "iny_escobar": 0.0,
       "iny_total": 96.3,
+      "linepack_total": null
+    },
+    {
+      "fecha": "2026-12-21",
+      "origen": "MODELO_FORECAST",
+      "tipo": "F",
+      "temp_prom_ba": null,
+      "demanda_total": 102.9,
+      "iny_tgs": 60.0,
+      "iny_tgn": 27.87,
+      "iny_gpm": 15.03,
+      "iny_bolivia": 0.0,
+      "iny_chile": 0.0,
+      "iny_escobar": 0.0,
+      "iny_total": 102.9,
       "linepack_total": null
     }
   ]
