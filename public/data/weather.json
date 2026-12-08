@@ -1,92 +1,92 @@
 {
-  "generated_at": "2026-12-07T01:12:43+00:00",
+  "generated_at": "2026-12-08T02:56:28+00:00",
   "source": "Open-Meteo API (Buenos Aires)",
-  "source_date": "2026-12-06",
+  "source_date": "2026-12-07",
   "data": {
     "forecast": [
       {
-        "fecha": "2026-12-06",
-        "temp_max": 29.3,
-        "temp_min": 21.2,
-        "temp_prom": 25.2
-      },
-      {
         "fecha": "2026-12-07",
-        "temp_max": 30.9,
-        "temp_min": 21.0,
-        "temp_prom": 25.9
+        "temp_max": 30.7,
+        "temp_min": 21.5,
+        "temp_prom": 26.1
       },
       {
         "fecha": "2026-12-08",
-        "temp_max": 27.1,
-        "temp_min": 19.1,
-        "temp_prom": 23.1
+        "temp_max": 27.4,
+        "temp_min": 19.3,
+        "temp_prom": 23.4
       },
       {
         "fecha": "2026-12-09",
-        "temp_max": 24.1,
+        "temp_max": 25.5,
         "temp_min": 19.3,
-        "temp_prom": 21.7
+        "temp_prom": 22.4
       },
       {
         "fecha": "2026-12-10",
-        "temp_max": 29.1,
-        "temp_min": 17.2,
-        "temp_prom": 23.1
+        "temp_max": 28.5,
+        "temp_min": 18.3,
+        "temp_prom": 23.4
       },
       {
         "fecha": "2026-12-11",
-        "temp_max": 27.9,
-        "temp_min": 20.6,
-        "temp_prom": 24.2
+        "temp_max": 26.5,
+        "temp_min": 21.0,
+        "temp_prom": 23.8
       },
       {
         "fecha": "2026-12-12",
         "temp_max": 28.3,
-        "temp_min": 22.1,
-        "temp_prom": 25.2
+        "temp_min": 21.4,
+        "temp_prom": 24.9
       },
       {
         "fecha": "2026-12-13",
-        "temp_max": 30.4,
-        "temp_min": 21.7,
-        "temp_prom": 26.0
+        "temp_max": 29.3,
+        "temp_min": 21.1,
+        "temp_prom": 25.2
       },
       {
         "fecha": "2026-12-14",
-        "temp_max": 28.2,
-        "temp_min": 17.7,
-        "temp_prom": 22.9
+        "temp_max": 25.9,
+        "temp_min": 16.3,
+        "temp_prom": 21.1
       },
       {
         "fecha": "2026-12-15",
-        "temp_max": 26.4,
-        "temp_min": 17.2,
-        "temp_prom": 21.8
+        "temp_max": 24.1,
+        "temp_min": 14.3,
+        "temp_prom": 19.2
       },
       {
         "fecha": "2026-12-16",
-        "temp_max": 31.6,
-        "temp_min": 20.7,
-        "temp_prom": 26.1
+        "temp_max": 28.8,
+        "temp_min": 19.8,
+        "temp_prom": 24.3
       },
       {
         "fecha": "2026-12-17",
-        "temp_max": 33.2,
-        "temp_min": 23.6,
-        "temp_prom": 28.4
+        "temp_max": 30.3,
+        "temp_min": 22.5,
+        "temp_prom": 26.4
       },
       {
         "fecha": "2026-12-18",
-        "temp_max": 34.2,
-        "temp_min": 25.5,
-        "temp_prom": 29.9
+        "temp_max": 33.5,
+        "temp_min": 24.2,
+        "temp_prom": 28.9
       },
       {
         "fecha": "2026-12-19",
-        "temp_max": 30.4,
-        "temp_min": 22.8,
-        "temp_prom": 26.6
+        "temp_max": 33.3,
+        "temp_min": 26.6,
+        "temp_prom": 29.9
+      },
+      {
+        "fecha": "2026-12-20",
+        "temp_max": 31.8,
+        "temp_min": 18.9,
+        "temp_prom": 25.4
       }
     ]
   }
