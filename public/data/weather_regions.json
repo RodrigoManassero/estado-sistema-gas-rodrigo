@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T01:51:50+00:00",
+  "generated_at": "2026-12-09T04:07:26+00:00",
   "source": "Open-Meteo API (multi-ciudad)",
-  "source_date": "2026-12-08",
+  "source_date": "2026-12-09",
   "data": [
     {
       "id": "ba",
@@ -10,12 +10,6 @@
       "lon": -58.3816,
       "region": "pampa",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 25.4,
-          "temp_min": 19.4,
-          "temp_prom": 22.4
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 26.8,
@@ -93,6 +87,12 @@
           "temp_max": 31.9,
           "temp_min": 22.5,
           "temp_prom": 27.2
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 29.3,
+          "temp_min": 21.1,
+          "temp_prom": 25.2
         }
       ]
     },
@@ -103,12 +103,6 @@
       "lon": -60.6393,
       "region": "pampa",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 27.8,
-          "temp_min": 18.9,
-          "temp_prom": 23.4
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 23.6,
@@ -186,6 +180,12 @@
           "temp_max": 31.2,
           "temp_min": 23.0,
           "temp_prom": 27.1
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 30.5,
+          "temp_min": 22.7,
+          "temp_prom": 26.6
         }
       ]
     },
@@ -196,12 +196,6 @@
       "lon": -64.1888,
       "region": "centro",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 32.3,
-          "temp_min": 18.7,
-          "temp_prom": 25.5
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 27.3,
@@ -279,6 +273,12 @@
           "temp_max": 30.2,
           "temp_min": 20.9,
           "temp_prom": 25.5
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 30.2,
+          "temp_min": 21.3,
+          "temp_prom": 25.8
         }
       ]
     },
@@ -289,12 +289,6 @@
       "lon": -60.7,
       "region": "pampa",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 26.8,
-          "temp_min": 20.6,
-          "temp_prom": 23.7
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 26.4,
@@ -372,6 +366,12 @@
           "temp_max": 30.0,
           "temp_min": 23.3,
           "temp_prom": 26.6
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 30.7,
+          "temp_min": 23.5,
+          "temp_prom": 27.1
         }
       ]
     },
@@ -382,12 +382,6 @@
       "lon": -68.8458,
       "region": "cuyo",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 26.3,
-          "temp_min": 16.6,
-          "temp_prom": 21.5
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 24.4,
@@ -465,6 +459,12 @@
           "temp_max": 28.2,
           "temp_min": 20.3,
           "temp_prom": 24.2
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 28.1,
+          "temp_min": 19.1,
+          "temp_prom": 23.6
         }
       ]
     },
@@ -475,12 +475,6 @@
       "lon": -68.0591,
       "region": "patagonia",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 31.7,
-          "temp_min": 18.1,
-          "temp_prom": 24.9
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 28.3,
@@ -558,6 +552,12 @@
           "temp_max": 31.4,
           "temp_min": 16.9,
           "temp_prom": 24.1
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 28.1,
+          "temp_min": 17.6,
+          "temp_prom": 22.9
         }
       ]
     },
@@ -568,12 +568,6 @@
       "lon": -62.2724,
       "region": "pampa",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 32.2,
-          "temp_min": 19.7,
-          "temp_prom": 26.0
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 26.5,
@@ -651,6 +645,12 @@
           "temp_max": 26.9,
           "temp_min": 15.0,
           "temp_prom": 20.9
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 26.7,
+          "temp_min": 14.1,
+          "temp_prom": 20.4
         }
       ]
     },
@@ -661,12 +661,6 @@
       "lon": -71.3229,
       "region": "patagonia",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 18.1,
-          "temp_min": 8.5,
-          "temp_prom": 13.3
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 18.4,
@@ -744,6 +738,12 @@
           "temp_max": 18.3,
           "temp_min": 7.1,
           "temp_prom": 12.7
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 22.7,
+          "temp_min": 5.9,
+          "temp_prom": 14.3
         }
       ]
     },
@@ -754,12 +754,6 @@
       "lon": -65.4117,
       "region": "noa",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 25.0,
-          "temp_min": 16.6,
-          "temp_prom": 20.8
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 28.4,
@@ -837,6 +831,12 @@
           "temp_max": 29.8,
           "temp_min": 18.4,
           "temp_prom": 24.1
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 28.9,
+          "temp_min": 18.0,
+          "temp_prom": 23.4
         }
       ]
     },
@@ -847,12 +847,6 @@
       "lon": -65.2176,
       "region": "noa",
       "forecast": [
-        {
-          "fecha": "2026-12-08",
-          "temp_max": 28.5,
-          "temp_min": 20.0,
-          "temp_prom": 24.2
-        },
         {
           "fecha": "2026-12-09",
           "temp_max": 28.7,
@@ -930,6 +924,12 @@
           "temp_max": 29.5,
           "temp_min": 22.6,
           "temp_prom": 26.1
+        },
+        {
+          "fecha": "2026-12-22",
+          "temp_max": 28.0,
+          "temp_min": 22.2,
+          "temp_prom": 25.1
         }
       ]
     }

@@ -1,15 +1,9 @@
 {
-  "generated_at": "2026-12-09T01:51:50+00:00",
+  "generated_at": "2026-12-09T04:07:26+00:00",
   "source": "Open-Meteo API (Buenos Aires)",
-  "source_date": "2026-12-08",
+  "source_date": "2026-12-09",
   "data": {
     "forecast": [
-      {
-        "fecha": "2026-12-08",
-        "temp_max": 25.4,
-        "temp_min": 19.4,
-        "temp_prom": 22.4
-      },
       {
         "fecha": "2026-12-09",
         "temp_max": 26.8,
@@ -87,6 +81,12 @@
         "temp_max": 31.9,
         "temp_min": 22.5,
         "temp_prom": 27.2
+      },
+      {
+        "fecha": "2026-12-22",
+        "temp_max": 29.3,
+        "temp_min": 21.1,
+        "temp_prom": 25.2
       }
     ]
   }
