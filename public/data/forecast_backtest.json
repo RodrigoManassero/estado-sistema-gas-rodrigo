@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:07:53+00:00",
+  "generated_at": "2026-12-09T14:32:02+00:00",
   "source": "rolling train/predict on ENARGAS RDS",
   "source_date": null,
   "data": {
@@ -8,16 +8,11 @@
     "segments": {
       "prioritaria": {
         "metrics": {
-          "mae": 4.59,
-          "mape": 15.96,
+          "mae": 4.63,
+          "mape": 16.35,
           "n": 60
         },
         "series": [
-          {
-            "fecha": "2026-10-10",
-            "actual": 47.7,
-            "predicted": 50.58
-          },
           {
             "fecha": "2026-10-11",
             "actual": 49.2,
@@ -312,6 +307,11 @@
             "fecha": "2026-12-08",
             "actual": 15.2,
             "predicted": 20.85
+          },
+          {
+            "fecha": "2026-12-09",
+            "actual": 17.9,
+            "predicted": 23.15
           }
         ]
       },
@@ -322,11 +322,6 @@
           "n": 0
         },
         "series": [
-          {
-            "fecha": "2026-10-10",
-            "actual": null,
-            "predicted": 27.08
-          },
           {
             "fecha": "2026-10-11",
             "actual": null,
@@ -621,21 +616,21 @@
             "fecha": "2026-12-08",
             "actual": null,
             "predicted": 47.09
+          },
+          {
+            "fecha": "2026-12-09",
+            "actual": null,
+            "predicted": 49.72
           }
         ]
       },
       "demanda_total": {
         "metrics": {
-          "mae": 16.26,
-          "mape": 15.87,
+          "mae": 16.28,
+          "mape": 15.91,
           "n": 60
         },
         "series": [
-          {
-            "fecha": "2026-10-10",
-            "actual": 119.1,
-            "predicted": 131.35
-          },
           {
             "fecha": "2026-10-11",
             "actual": 120.1,
@@ -930,6 +925,11 @@
             "fecha": "2026-12-08",
             "actual": 97.2,
             "predicted": 120.57
+          },
+          {
+            "fecha": "2026-12-09",
+            "actual": 104.3,
+            "predicted": 117.5
           }
         ]
       }
