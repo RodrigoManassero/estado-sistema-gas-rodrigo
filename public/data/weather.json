@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-09T00:01:46+00:00",
+  "generated_at": "2026-12-09T01:48:04+00:00",
   "source": "Open-Meteo API (Buenos Aires)",
   "source_date": "2026-12-08",
   "data": {
     "forecast": [
       {
         "fecha": "2026-12-08",
-        "temp_max": 25.8,
+        "temp_max": 25.4,
         "temp_min": 19.4,
-        "temp_prom": 22.6
+        "temp_prom": 22.4
       },
       {
         "fecha": "2026-12-09",
-        "temp_max": 26.4,
-        "temp_min": 19.5,
-        "temp_prom": 22.9
+        "temp_max": 26.8,
+        "temp_min": 19.4,
+        "temp_prom": 23.1
       },
       {
         "fecha": "2026-12-10",
-        "temp_max": 28.5,
-        "temp_min": 18.4,
-        "temp_prom": 23.4
+        "temp_max": 27.7,
+        "temp_min": 18.9,
+        "temp_prom": 23.3
       },
       {
         "fecha": "2026-12-11",
-        "temp_max": 27.4,
-        "temp_min": 20.8,
+        "temp_max": 26.3,
+        "temp_min": 22.0,
         "temp_prom": 24.1
       },
       {
         "fecha": "2026-12-12",
-        "temp_max": 27.5,
-        "temp_min": 22.3,
-        "temp_prom": 24.9
+        "temp_max": 27.3,
+        "temp_min": 21.6,
+        "temp_prom": 24.5
       },
       {
         "fecha": "2026-12-13",
-        "temp_max": 28.0,
-        "temp_min": 21.4,
-        "temp_prom": 24.7
+        "temp_max": 29.1,
+        "temp_min": 22.0,
+        "temp_prom": 25.6
       },
       {
         "fecha": "2026-12-14",
-        "temp_max": 28.0,
+        "temp_max": 27.8,
         "temp_min": 18.0,
-        "temp_prom": 23.0
+        "temp_prom": 22.9
       },
       {
         "fecha": "2026-12-15",
