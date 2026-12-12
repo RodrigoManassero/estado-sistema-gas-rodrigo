@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:14:44+00:00",
+  "generated_at": "2026-12-12T10:07:36+00:00",
   "source": "Open-Meteo API (window 2026-11-12 to 2026-12-11 merged with local history)",
   "source_date": "2026-12-11",
   "data": [
@@ -39909,14 +39909,14 @@
         },
         {
           "fecha": "2026-12-02",
-          "temp_max": 23.4,
-          "temp_min": 19.5,
-          "temp_prom": 21.4
+          "temp_max": 23.3,
+          "temp_min": 19.3,
+          "temp_prom": 21.3
         },
         {
           "fecha": "2026-12-03",
           "temp_max": 19.3,
-          "temp_min": 16.0,
+          "temp_min": 15.9,
           "temp_prom": 17.6
         },
         {
@@ -39928,7 +39928,7 @@
         {
           "fecha": "2026-12-05",
           "temp_max": 29.6,
-          "temp_min": 15.3,
+          "temp_min": 15.4,
           "temp_prom": 22.5
         },
         {
