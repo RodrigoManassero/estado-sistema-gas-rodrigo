@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:43:14+00:00",
+  "generated_at": "2026-12-15T14:43:19+00:00",
   "source": "ENARGAS RDS regression (temp + day-of-week)",
   "source_date": "2026-12-15",
   "data": {
@@ -116,11 +116,11 @@
         "temp_min": 21.8,
         "prioritaria_est": 24.0,
         "usinas_est": 36.4,
-        "industria_est": 36.2,
+        "industria_est": 36.1,
         "gnc_est": 5.5,
         "combustible_est": 3.5,
         "exportaciones_est": 6.9,
-        "demanda_total_est": 112.5,
+        "demanda_total_est": 112.4,
         "usinas_est_modelo": 47.0,
         "usinas_fuente": "modelo_ajustado"
       },
@@ -216,7 +216,7 @@
       }
     ],
     "regression": {
-      "n_points": 896,
+      "n_points": 897,
       "features": [
         "temp_BA",
         "day_of_week"
@@ -227,22 +227,22 @@
       "usinas_anchor": {
         "ancla_fecha": "2026-12-20",
         "sesgo": -10.58,
-        "ultimo_dato_real": "2026-12-13",
-        "dias_programa_semanal": 7
+        "ultimo_dato_real": "2026-12-14",
+        "dias_programa_semanal": 6
       },
       "prioritaria": {
         "label": "Prioritaria",
-        "slope": 5.95,
+        "slope": 5.951,
         "intercept": 22.6,
         "r2": 0.831,
         "r2_temp_only": 0.82,
-        "n_points": 896,
+        "n_points": 897,
         "dow_offsets": {
           "0": -0.1,
-          "1": 1.39,
+          "1": 1.35,
           "2": 2.71,
           "3": 1.79,
-          "4": 1.45,
+          "4": 1.46,
           "5": -2.54,
           "6": -4.62
         },
@@ -274,10 +274,10 @@
         "intercept": 30.5,
         "r2": 0.227,
         "r2_temp_only": 0.198,
-        "n_points": 950,
+        "n_points": 951,
         "dow_offsets": {
           "0": 0.32,
-          "1": 0.34,
+          "1": 0.33,
           "2": 0.34,
           "3": 0.31,
           "4": 0.16,
@@ -291,9 +291,9 @@
         "label": "GNC",
         "slope": -0.004,
         "intercept": 5.6,
-        "r2": 0.563,
+        "r2": 0.562,
         "r2_temp_only": 0.005,
-        "n_points": 950,
+        "n_points": 951,
         "dow_offsets": {
           "0": -0.01,
           "1": 0.01,
@@ -310,9 +310,9 @@
         "label": "Combustible",
         "slope": -0.019,
         "intercept": 4.0,
-        "r2": 0.061,
-        "r2_temp_only": 0.059,
-        "n_points": 950,
+        "r2": 0.062,
+        "r2_temp_only": 0.06,
+        "n_points": 951,
         "dow_offsets": {
           "0": -0.03,
           "1": -0.01,
