@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T08:38:30+00:00",
+  "generated_at": "2026-12-15T10:49:33+00:00",
   "source": "CAMMESA PPO — Consumo Combustibles (aggregated per day)",
-  "source_date": "2026-12-10",
+  "source_date": "2026-12-13",
   "data": [
     {
       "fecha": "2026-01-20",
@@ -3369,6 +3369,45 @@
       "gen_gasoil_mwh": 37.0,
       "plants_counted": 239,
       "source": "Parte_101226.xlsx"
+    },
+    {
+      "fecha": "2026-12-11",
+      "gas_mmm3": 36.831,
+      "carbon_tn": 0.0,
+      "fueloil_tn": 0.0,
+      "gasoil_m3": 31.5,
+      "gen_gas_mwh": 183140.8,
+      "gen_carbon_mwh": 0.0,
+      "gen_fueloil_mwh": 0.0,
+      "gen_gasoil_mwh": 113.0,
+      "plants_counted": 239,
+      "source": "Parte_111226.xlsx"
+    },
+    {
+      "fecha": "2026-12-12",
+      "gas_mmm3": 30.975,
+      "carbon_tn": 0.0,
+      "fueloil_tn": 0.0,
+      "gasoil_m3": 29.9,
+      "gen_gas_mwh": 155237.5,
+      "gen_carbon_mwh": 0.0,
+      "gen_fueloil_mwh": 0.0,
+      "gen_gasoil_mwh": 105.0,
+      "plants_counted": 239,
+      "source": "Parte_121226.xlsx"
+    },
+    {
+      "fecha": "2026-12-13",
+      "gas_mmm3": 33.815,
+      "carbon_tn": 0.0,
+      "fueloil_tn": 0.0,
+      "gasoil_m3": 75.1,
+      "gen_gas_mwh": 166823.3,
+      "gen_carbon_mwh": 0.0,
+      "gen_fueloil_mwh": 0.0,
+      "gen_gasoil_mwh": 286.0,
+      "plants_counted": 239,
+      "source": "Parte_131226.xlsx"
     }
   ],
   "failures": []
