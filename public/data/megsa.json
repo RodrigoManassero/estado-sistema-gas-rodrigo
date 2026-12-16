@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:30:14+00:00",
+  "generated_at": "2026-12-16T07:44:30+00:00",
   "source": "MEGSA public API (megsa.ar/api)",
   "source_date": null,
   "data": {
@@ -83,7 +83,7 @@
       "displayName": "DOLAR"
     },
     "rondas": [],
-    "fetched_at": "2026-12-16T06:30:14+00:00"
+    "fetched_at": "2026-12-16T07:44:30+00:00"
   },
   "errors": null
 }
