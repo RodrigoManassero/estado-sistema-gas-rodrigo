@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T00:57:29+00:00",
+  "generated_at": "2026-12-17T16:55:39+00:00",
   "source": "ENARGAS Reporte Diario del Sistema (RDS)",
-  "source_date": "2026-12-16",
+  "source_date": "2026-12-17",
   "data": [
     {
       "fecha": "2024-04-20",
@@ -47672,8 +47672,59 @@
     },
     {
       "fecha": "2026-12-16",
+      "source": "RDS_20261216.pdf",
       "linepack_total": 362.4,
       "linepack_delta": -7.0,
+      "consumo_total_estimado": 116.6,
+      "temperatura_ba": {
+        "min": 18.0,
+        "max": 30.0,
+        "tm": 24.0
+      },
+      "importaciones": {
+        "bolivia": {
+          "programa": 0.0
+        },
+        "chile": {
+          "programa": 0.0
+        },
+        "escobar": {
+          "programa": 0.0
+        },
+        "bahia_blanca": {
+          "programa": 0.0
+        }
+      },
+      "consumos": {
+        "prioritaria": {
+          "programa": 18.4
+        },
+        "usinas": {
+          "programa": 40.7
+        },
+        "industria": {
+          "programa": 37.7
+        },
+        "gnc": {
+          "programa": 6.0
+        },
+        "combustible": {
+          "programa": 3.2
+        }
+      },
+      "exportaciones": {
+        "tgn": {
+          "vol_exportar": 8.3
+        },
+        "tgs": {
+          "vol_exportar": 2.4
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-17",
+      "linepack_total": 356.9,
+      "linepack_delta": -5.5,
       "importaciones": {
         "bolivia": {
           "programa": 0.0,
@@ -47702,7 +47753,7 @@
       },
       "exportaciones": {
         "tgn": {
-          "vol_exportar": 8.3,
+          "vol_exportar": 4.5,
           "prom_mes_2025": 4.9,
           "misma_semana_2025": 5.0
         },
@@ -47714,63 +47765,57 @@
       },
       "consumos": {
         "prioritaria": {
-          "programa": 18.4,
+          "programa": 17.2,
           "prom_mes_2025": 16.3,
           "misma_semana_2025": 17.4
         },
         "usinas": {
-          "programa": 40.7,
+          "programa": 49.4,
           "prom_mes_2025": 45.8,
           "misma_semana_2025": 43.7
         },
         "industria": {
-          "programa": 37.7,
+          "programa": 37.5,
           "prom_mes_2025": 34.0,
           "misma_semana_2025": 35.4
         },
         "gnc": {
-          "programa": 6.0,
+          "programa": 6.1,
           "prom_mes_2025": 5.4,
           "misma_semana_2025": 5.6
         },
         "combustible": {
-          "programa": 3.2,
+          "programa": 3.1,
           "prom_mes_2025": 3.2,
           "misma_semana_2025": 3.4
         }
       },
-      "consumo_total_estimado": 116.6,
+      "consumo_total_estimado": 120.2,
       "temperatura_ba": {
-        "min": 18.0,
-        "max": 30.0,
-        "tm": 24.0,
+        "min": 21.0,
+        "max": 34.0,
+        "tm": 27.5,
         "tm_2025": 25.9,
         "tm_misma_semana": 24.7
       },
       "forecast_temp_ba": [
         {
-          "fecha": "2026-12-17",
-          "min": 22.0,
-          "max": 34.0,
-          "tm": 28.0
-        },
-        {
           "fecha": "2026-12-18",
-          "min": 22.0,
+          "min": 21.0,
           "max": 30.0,
-          "tm": 26.0
+          "tm": 25.5
         },
         {
           "fecha": "2026-12-19",
           "min": 22.0,
-          "max": 30.0,
-          "tm": 26.0
+          "max": 28.0,
+          "tm": 25.0
         },
         {
           "fecha": "2026-12-20",
           "min": 22.0,
-          "max": 30.0,
-          "tm": 26.0
+          "max": 31.0,
+          "tm": 26.5
         },
         {
           "fecha": "2026-12-21",
@@ -47780,12 +47825,18 @@
         },
         {
           "fecha": "2026-12-22",
-          "min": 21.0,
+          "min": 22.0,
+          "max": 31.0,
+          "tm": 26.5
+        },
+        {
+          "fecha": "2026-12-23",
+          "min": 20.0,
           "max": 28.0,
-          "tm": 24.5
+          "tm": 24.0
         }
       ],
-      "source": "RDS_20261216.pdf"
+      "source": "RDS_20261217.pdf"
     }
   ],
   "issues": []
