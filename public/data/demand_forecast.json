@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:38:14+00:00",
+  "generated_at": "2026-12-21T21:39:17+00:00",
   "source": "ENARGAS RDS regression (temp + day-of-week)",
   "source_date": "2026-12-21",
   "data": {
@@ -227,8 +227,8 @@
       "usinas_anchor": {
         "ancla_fecha": "2026-12-27",
         "sesgo": -7.15,
-        "ultimo_dato_real": "2026-12-17",
-        "dias_programa_semanal": 10
+        "ultimo_dato_real": "2026-12-20",
+        "dias_programa_semanal": 7
       },
       "prioritaria": {
         "label": "Prioritaria",
