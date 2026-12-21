@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:45:18+00:00",
+  "generated_at": "2026-12-21T23:04:19+00:00",
   "source": "Cascada 6 niveles: PS_REAL > RDS > PS_PROJ > CAMMESA_WEEKLY > MODELO > WEATHER_HISTORY",
   "source_date": "2026-12-27",
   "data": [
@@ -53300,8 +53300,8 @@
       "tramo_final_tgn": null,
       "tf_lim_inf_tgn": null,
       "tf_lim_sup_tgn": null,
-      "temp_min_ba": 19.9,
-      "temp_max_ba": 24.4,
+      "temp_min_ba": 19.8,
+      "temp_max_ba": 24.5,
       "temp_prom_ba": 22.1,
       "temp_min_esquel": null,
       "temp_max_esquel": null,
@@ -53468,8 +53468,8 @@
       "tramo_final_tgn": null,
       "tf_lim_inf_tgn": null,
       "tf_lim_sup_tgn": null,
-      "temp_min_ba": 20.8,
-      "temp_max_ba": 29.6,
+      "temp_min_ba": 20.9,
+      "temp_max_ba": 29.7,
       "temp_prom_ba": 25.2,
       "temp_min_esquel": null,
       "temp_max_esquel": null,
