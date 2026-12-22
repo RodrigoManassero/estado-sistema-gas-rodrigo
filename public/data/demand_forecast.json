@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:54:31+00:00",
+  "generated_at": "2026-12-22T21:29:33+00:00",
   "source": "ENARGAS RDS regression (temp + day-of-week)",
   "source_date": "2026-12-22",
   "data": {
@@ -100,12 +100,12 @@
         "temp_max": 25.3,
         "temp_min": 18.9,
         "prioritaria_est": 22.5,
-        "usinas_est": 38.7,
+        "usinas_est": 19.4,
         "industria_est": 35.4,
         "gnc_est": 5.5,
         "combustible_est": 3.5,
         "exportaciones_est": 6.9,
-        "demanda_total_est": 112.5,
+        "demanda_total_est": 93.2,
         "usinas_est_modelo": 42.4,
         "usinas_fuente": "modelo_ajustado"
       },
@@ -115,14 +115,14 @@
         "temp_max": 28.8,
         "temp_min": 20.7,
         "prioritaria_est": 23.9,
-        "usinas_est": 42.2,
+        "usinas_est": 45.14,
         "industria_est": 36.0,
         "gnc_est": 5.5,
         "combustible_est": 3.5,
         "exportaciones_est": 6.9,
-        "demanda_total_est": 118.0,
+        "demanda_total_est": 120.9,
         "usinas_est_modelo": 45.9,
-        "usinas_fuente": "modelo_ajustado"
+        "usinas_fuente": "programa_semanal"
       },
       {
         "fecha": "2026-12-30",
@@ -130,14 +130,14 @@
         "temp_max": 32.9,
         "temp_min": 15.1,
         "prioritaria_est": 25.3,
-        "usinas_est": 41.0,
+        "usinas_est": 46.37,
         "industria_est": 35.9,
         "gnc_est": 5.5,
         "combustible_est": 3.5,
         "exportaciones_est": 6.9,
-        "demanda_total_est": 118.1,
+        "demanda_total_est": 123.5,
         "usinas_est_modelo": 44.7,
-        "usinas_fuente": "modelo_ajustado"
+        "usinas_fuente": "programa_semanal"
       },
       {
         "fecha": "2026-12-31",
@@ -145,14 +145,14 @@
         "temp_max": 24.4,
         "temp_min": 13.7,
         "prioritaria_est": 24.4,
-        "usinas_est": 34.8,
+        "usinas_est": 48.04,
         "industria_est": 34.8,
         "gnc_est": 5.6,
         "combustible_est": 3.6,
         "exportaciones_est": 6.9,
-        "demanda_total_est": 110.1,
+        "demanda_total_est": 123.3,
         "usinas_est_modelo": 38.5,
-        "usinas_fuente": "modelo_ajustado"
+        "usinas_fuente": "programa_semanal"
       },
       {
         "fecha": "2027-01-01",
@@ -160,14 +160,14 @@
         "temp_max": 29.1,
         "temp_min": 18.8,
         "prioritaria_est": 24.1,
-        "usinas_est": 40.3,
+        "usinas_est": 38.16,
         "industria_est": 35.7,
         "gnc_est": 5.9,
         "combustible_est": 3.5,
         "exportaciones_est": 6.9,
-        "demanda_total_est": 116.4,
+        "demanda_total_est": 114.3,
         "usinas_est_modelo": 44.0,
-        "usinas_fuente": "modelo_ajustado"
+        "usinas_fuente": "programa_semanal"
       },
       {
         "fecha": "2027-01-02",
@@ -175,14 +175,14 @@
         "temp_max": 26.7,
         "temp_min": 20.9,
         "prioritaria_est": 20.1,
-        "usinas_est": 37.6,
+        "usinas_est": 26.33,
         "industria_est": 34.8,
         "gnc_est": 5.6,
         "combustible_est": 3.5,
         "exportaciones_est": 6.9,
-        "demanda_total_est": 108.5,
+        "demanda_total_est": 97.2,
         "usinas_est_modelo": 41.3,
-        "usinas_fuente": "modelo_ajustado"
+        "usinas_fuente": "programa_semanal"
       },
       {
         "fecha": "2027-01-03",
@@ -190,14 +190,14 @@
         "temp_max": 28.2,
         "temp_min": 20.9,
         "prioritaria_est": 18.0,
-        "usinas_est": 36.4,
+        "usinas_est": 27.07,
         "industria_est": 34.8,
         "gnc_est": 4.9,
         "combustible_est": 3.5,
         "exportaciones_est": 6.9,
-        "demanda_total_est": 104.5,
+        "demanda_total_est": 95.2,
         "usinas_est_modelo": 40.1,
-        "usinas_fuente": "modelo_ajustado"
+        "usinas_fuente": "programa_semanal"
       },
       {
         "fecha": "2027-01-04",
@@ -205,14 +205,14 @@
         "temp_max": 30.2,
         "temp_min": 22.9,
         "prioritaria_est": 22.5,
-        "usinas_est": 44.0,
+        "usinas_est": 24.69,
         "industria_est": 36.4,
         "gnc_est": 5.5,
         "combustible_est": 3.4,
         "exportaciones_est": 6.9,
-        "demanda_total_est": 118.7,
+        "demanda_total_est": 99.4,
         "usinas_est_modelo": 47.7,
-        "usinas_fuente": "modelo_ajustado"
+        "usinas_fuente": "programa_semanal"
       }
     ],
     "regression": {
@@ -225,10 +225,10 @@
       "total_method": "suma de segmentos",
       "baseline_exportaciones": 6.9,
       "usinas_anchor": {
-        "ancla_fecha": "2026-12-27",
-        "sesgo": -3.75,
+        "ancla_fecha": "2027-01-04",
+        "sesgo": -23.01,
         "ultimo_dato_real": "2026-12-21",
-        "dias_programa_semanal": 6
+        "dias_programa_semanal": 13
       },
       "prioritaria": {
         "label": "Prioritaria",
