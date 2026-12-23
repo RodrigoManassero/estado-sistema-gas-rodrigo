@@ -1,11 +1,11 @@
 {
-  "doc_id": "5520256528C3381F03258ED50072C991",
+  "doc_id": "E025FAA8B8B9990A03258ED600590B3F",
   "nemo": "PROGRAMACION_SEMANAL",
-  "version": "2026-12-22T17:53:00.000-03:00",
-  "fecha_publicacion": "22/12/2026 17:53",
+  "version": "2026-12-23T13:12:00.000-03:00",
+  "fecha_publicacion": "23/12/2026 13:12",
   "archivo_origen": "psem5326.zip",
-  "tamano_bytes": 341911,
-  "sha256": "8ffd3d88aa6ecf2c7abf2e26458c23cba7f6268ced47121ae9a73e9af18c9b97",
-  "descargado_utc": "2026-12-22T21:01:14+00:00",
+  "tamano_bytes": 341968,
+  "sha256": "67733b20d168781c17484f19a0ee4a5350df555bb9e91d38aa3aa4f5fc0e8468",
+  "descargado_utc": "2026-12-23T19:15:48+00:00",
   "verificado_contra_version": true
 }

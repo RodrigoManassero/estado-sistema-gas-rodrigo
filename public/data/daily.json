@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T23:51:53+00:00",
+  "generated_at": "2026-12-23T19:15:49+00:00",
   "source": "Cascada 6 niveles: PS_REAL > RDS > PS_PROJ > CAMMESA_WEEKLY > MODELO > WEATHER_HISTORY",
-  "source_date": "2027-01-04",
+  "source_date": "2027-01-03",
   "data": [
     {
       "fecha": "2024-04-20",
@@ -53902,7 +53902,7 @@
       "var_linepack_tgs": null,
       "lim_inf_tgs": null,
       "lim_sup_tgs": null,
-      "linepack_tgn": 133.0,
+      "linepack_tgn": 124.38,
       "var_linepack_tgn": null,
       "lim_inf_tgn": null,
       "lim_sup_tgn": null,
@@ -53958,7 +53958,7 @@
       "var_linepack_tgs": null,
       "lim_inf_tgs": null,
       "lim_sup_tgs": null,
-      "linepack_tgn": null,
+      "linepack_tgn": 133.0,
       "var_linepack_tgn": null,
       "lim_inf_tgn": null,
       "lim_sup_tgn": null,
@@ -53989,7 +53989,7 @@
       "origen_dato": "PS_PROYECCION",
       "estado": null,
       "estado_tgs": null,
-      "estado_tgn": null,
+      "estado_tgn": "ALERTA",
       "iny_chile": 0.0,
       "cammesa_gas_est": 54.0,
       "cammesa_gasoil_est": 0.121,
@@ -54221,7 +54221,7 @@
       "cammesa_carbon_est": 0.0
     },
     {
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-28",
       "demanda_total": 45.1,
       "prioritaria": null,
       "industria": null,
@@ -54277,7 +54277,7 @@
       "cammesa_carbon_est": 0.0
     },
     {
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-29",
       "demanda_total": 46.4,
       "prioritaria": null,
       "industria": null,
@@ -54333,7 +54333,7 @@
       "cammesa_carbon_est": 0.0
     },
     {
-      "fecha": "2026-12-31",
+      "fecha": "2026-12-30",
       "demanda_total": 48.0,
       "prioritaria": null,
       "industria": null,
@@ -54389,7 +54389,7 @@
       "cammesa_carbon_est": 0.0
     },
     {
-      "fecha": "2027-01-01",
+      "fecha": "2026-12-31",
       "demanda_total": 38.2,
       "prioritaria": null,
       "industria": null,
@@ -54445,7 +54445,7 @@
       "cammesa_carbon_est": 0.0
     },
     {
-      "fecha": "2027-01-02",
+      "fecha": "2027-01-01",
       "demanda_total": 26.3,
       "prioritaria": null,
       "industria": null,
@@ -54501,7 +54501,7 @@
       "cammesa_carbon_est": 0.0
     },
     {
-      "fecha": "2027-01-03",
+      "fecha": "2027-01-02",
       "demanda_total": 27.1,
       "prioritaria": null,
       "industria": null,
@@ -54557,7 +54557,7 @@
       "cammesa_carbon_est": 0.0
     },
     {
-      "fecha": "2027-01-04",
+      "fecha": "2027-01-03",
       "demanda_total": 24.7,
       "prioritaria": null,
       "industria": null,
