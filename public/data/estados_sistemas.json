@@ -1,6 +1,10 @@
 [
     {
-        "fecha": "20/12/2026",
+        "fecha": "25/12/2026",
+        "estado_tgs": "Normal"
+    },
+    {
+        "fecha": "26/12/2026",
         "estado_tgs": "Normal"
     }
 ]
