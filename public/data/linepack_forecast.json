@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:03:14+00:00",
+  "generated_at": "2026-12-26T20:09:30+00:00",
   "source": "Reversión a la media del nivel (k por backtest)",
   "source_date": "2026-12-23",
   "data": {
@@ -19,20 +19,20 @@
       {
         "fecha": "2026-12-26",
         "linepack_total_est": 358.05,
-        "temp_prom": 23.7,
+        "temp_prom": 23.6,
         "linepack_tgs_est": 228.3
       },
       {
         "fecha": "2026-12-27",
         "linepack_total_est": 359.15,
-        "temp_prom": 21.7,
+        "temp_prom": 21.5,
         "linepack_tgn_est": 131.98,
         "linepack_tgs_est": 228.2
       },
       {
         "fecha": "2026-12-28",
         "linepack_total_est": 360.09,
-        "temp_prom": 24.1,
+        "temp_prom": 23.6,
         "linepack_tgn_est": 131.11,
         "linepack_tgs_est": 228.11
       },
@@ -46,70 +46,70 @@
       {
         "fecha": "2026-12-30",
         "linepack_total_est": 361.57,
-        "temp_prom": 21.2,
+        "temp_prom": 21.9,
         "linepack_tgn_est": 129.75,
         "linepack_tgs_est": 227.95
       },
       {
         "fecha": "2026-12-31",
         "linepack_total_est": 362.15,
-        "temp_prom": 18.6,
+        "temp_prom": 18.0,
         "linepack_tgn_est": 129.22,
         "linepack_tgs_est": 227.88
       },
       {
         "fecha": "2027-01-01",
         "linepack_total_est": 362.64,
-        "temp_prom": 23.0,
+        "temp_prom": 22.6,
         "linepack_tgn_est": 128.77,
         "linepack_tgs_est": 227.82
       },
       {
         "fecha": "2027-01-02",
         "linepack_total_est": 363.06,
-        "temp_prom": 26.2,
+        "temp_prom": 26.0,
         "linepack_tgn_est": 128.39,
         "linepack_tgs_est": 227.76
       },
       {
         "fecha": "2027-01-03",
         "linepack_total_est": 363.41,
-        "temp_prom": 25.7,
+        "temp_prom": 26.4,
         "linepack_tgn_est": 128.06,
         "linepack_tgs_est": 227.71
       },
       {
         "fecha": "2027-01-04",
         "linepack_total_est": 363.71,
-        "temp_prom": 26.6,
+        "temp_prom": 28.0,
         "linepack_tgn_est": 127.78,
         "linepack_tgs_est": 227.67
       },
       {
         "fecha": "2027-01-05",
         "linepack_total_est": 363.97,
-        "temp_prom": 27.1,
+        "temp_prom": 24.0,
         "linepack_tgn_est": 127.54,
         "linepack_tgs_est": 227.63
       },
       {
         "fecha": "2027-01-06",
         "linepack_total_est": 364.19,
-        "temp_prom": 26.8,
+        "temp_prom": 25.2,
         "linepack_tgn_est": 127.34,
         "linepack_tgs_est": 227.59
       },
       {
         "fecha": "2027-01-07",
         "linepack_total_est": 364.37,
-        "temp_prom": 27.8,
+        "temp_prom": 20.9,
         "linepack_tgn_est": 127.17,
         "linepack_tgs_est": 227.56
       },
       {
         "fecha": "2027-01-08",
         "linepack_total_est": 364.53,
-        "temp_prom": 25.6,
+        "temp_prom": 21.1,
         "linepack_tgn_est": 127.03,
         "linepack_tgs_est": 227.53
       }
