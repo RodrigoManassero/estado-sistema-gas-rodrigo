@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:49:24+00:00",
+  "generated_at": "2026-12-27T18:27:42+00:00",
   "source": "rolling train/predict on ENARGAS RDS",
   "source_date": null,
   "data": {
@@ -8,16 +8,11 @@
     "segments": {
       "prioritaria": {
         "metrics": {
-          "mae": 3.61,
-          "mape": 17.97,
+          "mae": 3.48,
+          "mape": 18.0,
           "n": 60
         },
         "series": [
-          {
-            "fecha": "2026-10-28",
-            "actual": 37.3,
-            "predicted": 25.79
-          },
           {
             "fecha": "2026-10-29",
             "actual": 32.7,
@@ -312,6 +307,11 @@
             "fecha": "2026-12-26",
             "actual": 13.5,
             "predicted": 17.93
+          },
+          {
+            "fecha": "2026-12-27",
+            "actual": 11.7,
+            "predicted": 15.5
           }
         ]
       },
@@ -322,11 +322,6 @@
           "n": 0
         },
         "series": [
-          {
-            "fecha": "2026-10-28",
-            "actual": null,
-            "predicted": 38.9
-          },
           {
             "fecha": "2026-10-29",
             "actual": null,
@@ -621,21 +616,21 @@
             "fecha": "2026-12-26",
             "actual": null,
             "predicted": 44.94
+          },
+          {
+            "fecha": "2026-12-27",
+            "actual": null,
+            "predicted": 41.37
           }
         ]
       },
       "demanda_total": {
         "metrics": {
-          "mae": 15.79,
-          "mape": 15.83,
+          "mae": 15.93,
+          "mape": 16.06,
           "n": 60
         },
         "series": [
-          {
-            "fecha": "2026-10-28",
-            "actual": 117.2,
-            "predicted": 130.94
-          },
           {
             "fecha": "2026-10-29",
             "actual": 110.2,
@@ -930,6 +925,11 @@
             "fecha": "2026-12-26",
             "actual": 91.1,
             "predicted": 109.04
+          },
+          {
+            "fecha": "2026-12-27",
+            "actual": 85.2,
+            "predicted": 107.09
           }
         ]
       }
