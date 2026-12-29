@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T02:26:26+00:00",
+  "generated_at": "2026-12-29T20:47:33+00:00",
   "source": "ENARGAS Reporte Diario del Sistema (RDS)",
-  "source_date": "2026-12-28",
+  "source_date": "2026-12-29",
   "data": [
     {
       "fecha": "2024-04-20",
@@ -48284,8 +48284,59 @@
     },
     {
       "fecha": "2026-12-28",
+      "source": "RDS_20261228.pdf",
       "linepack_total": 366.4,
       "linepack_delta": 2.1,
+      "consumo_total_estimado": 101.8,
+      "temperatura_ba": {
+        "min": 19.0,
+        "max": 30.0,
+        "tm": 24.5
+      },
+      "importaciones": {
+        "bolivia": {
+          "programa": 0.0
+        },
+        "chile": {
+          "programa": 0.0
+        },
+        "escobar": {
+          "programa": 0.0
+        },
+        "bahia_blanca": {
+          "programa": 0.0
+        }
+      },
+      "consumos": {
+        "prioritaria": {
+          "programa": 15.4
+        },
+        "usinas": {
+          "programa": 32.2
+        },
+        "industria": {
+          "programa": 35.3
+        },
+        "gnc": {
+          "programa": 5.8
+        },
+        "combustible": {
+          "programa": 4.4
+        }
+      },
+      "exportaciones": {
+        "tgn": {
+          "vol_exportar": 6.4
+        },
+        "tgs": {
+          "vol_exportar": 2.2
+        }
+      }
+    },
+    {
+      "fecha": "2026-12-29",
+      "linepack_total": 364.8,
+      "linepack_delta": -1.6,
       "importaciones": {
         "bolivia": {
           "programa": 0.0,
@@ -48314,7 +48365,7 @@
       },
       "exportaciones": {
         "tgn": {
-          "vol_exportar": 6.4,
+          "vol_exportar": 4.9,
           "prom_mes_2025": 4.9,
           "misma_semana_2025": 5.6
         },
@@ -48326,51 +48377,45 @@
       },
       "consumos": {
         "prioritaria": {
-          "programa": 15.4,
+          "programa": 14.8,
           "prom_mes_2025": 16.3,
           "misma_semana_2025": 13.6
         },
         "usinas": {
-          "programa": 32.2,
+          "programa": 41.3,
           "prom_mes_2025": 45.8,
           "misma_semana_2025": 57.2
         },
         "industria": {
-          "programa": 35.3,
+          "programa": 35.0,
           "prom_mes_2025": 34.0,
           "misma_semana_2025": 32.2
         },
         "gnc": {
-          "programa": 5.8,
+          "programa": 5.9,
           "prom_mes_2025": 5.4,
           "misma_semana_2025": 5.3
         },
         "combustible": {
-          "programa": 4.4,
+          "programa": 3.7,
           "prom_mes_2025": 3.2,
           "misma_semana_2025": 3.1
         }
       },
-      "consumo_total_estimado": 101.8,
+      "consumo_total_estimado": 107.7,
       "temperatura_ba": {
-        "min": 19.0,
-        "max": 30.0,
-        "tm": 24.5,
+        "min": 21.0,
+        "max": 33.0,
+        "tm": 27.0,
         "tm_2025": 25.9,
         "tm_misma_semana": 30.8
       },
       "forecast_temp_ba": [
         {
-          "fecha": "2026-12-29",
-          "min": 22.0,
-          "max": 32.0,
-          "tm": 27.0
-        },
-        {
           "fecha": "2026-12-30",
-          "min": 20.0,
-          "max": 27.0,
-          "tm": 23.5
+          "min": 18.0,
+          "max": 24.0,
+          "tm": 21.0
         },
         {
           "fecha": "2026-12-31",
@@ -48380,24 +48425,30 @@
         },
         {
           "fecha": "2027-01-01",
-          "min": 18.0,
-          "max": 28.0,
-          "tm": 23.0
+          "min": 17.0,
+          "max": 30.0,
+          "tm": 23.5
         },
         {
           "fecha": "2027-01-02",
-          "min": 20.0,
-          "max": 29.0,
-          "tm": 24.5
+          "min": 21.0,
+          "max": 31.0,
+          "tm": 26.0
         },
         {
           "fecha": "2027-01-03",
-          "min": 21.0,
-          "max": 28.0,
-          "tm": 24.5
+          "min": 22.0,
+          "max": 30.0,
+          "tm": 26.0
+        },
+        {
+          "fecha": "2027-01-04",
+          "min": 22.0,
+          "max": 30.0,
+          "tm": 26.0
         }
       ],
-      "source": "RDS_20261228.pdf"
+      "source": "RDS_20261229.pdf"
     }
   ],
   "issues": []
