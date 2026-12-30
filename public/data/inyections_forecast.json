@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:16:23Z",
+  "generated_at": "2026-12-30T00:39:47Z",
   "source": "Injections Forecast Model",
   "last_ps_date": "2027-01-01",
   "historical_weights": {
@@ -17,14 +17,14 @@
       "origen": "MODELO_FORECAST",
       "tipo": "F",
       "temp_prom_ba": null,
-      "demanda_total": 98.2,
-      "iny_tgs": 57.48,
-      "iny_tgn": 25.92,
-      "iny_gpm": 14.8,
+      "demanda_total": 98.1,
+      "iny_tgs": 57.42,
+      "iny_tgn": 25.9,
+      "iny_gpm": 14.78,
       "iny_bolivia": 0.0,
       "iny_chile": 0.0,
       "iny_escobar": 0.0,
-      "iny_total": 98.2,
+      "iny_total": 98.1,
       "linepack_total": null
     },
     {
@@ -32,14 +32,14 @@
       "origen": "MODELO_FORECAST",
       "tipo": "F",
       "temp_prom_ba": null,
-      "demanda_total": 93.0,
-      "iny_tgs": 54.43,
-      "iny_tgn": 24.55,
-      "iny_gpm": 14.02,
+      "demanda_total": 92.9,
+      "iny_tgs": 54.37,
+      "iny_tgn": 24.52,
+      "iny_gpm": 14.0,
       "iny_bolivia": 0.0,
       "iny_chile": 0.0,
       "iny_escobar": 0.0,
-      "iny_total": 93.0,
+      "iny_total": 92.89,
       "linepack_total": null
     },
     {
