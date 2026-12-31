@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:08:36+00:00",
+  "generated_at": "2026-12-31T00:30:17+00:00",
   "source": "MEGSA public API (megsa.ar/api)",
   "source_date": null,
   "data": {
@@ -16,7 +16,7 @@
         "previousPeriod": null,
         "nominalDifference": -0.03,
         "percentageDifference": -1.08,
-        "lastUpdated": "2026-12-30T19:00:05.625209",
+        "lastUpdated": "2026-12-30T19:50:04.5341868",
         "marketType": "Gas",
         "displayName": "NAT GAS"
       },
@@ -32,7 +32,7 @@
         "previousPeriod": null,
         "nominalDifference": -0.29,
         "percentageDifference": -0.45,
-        "lastUpdated": "2026-12-30T19:00:06.432764",
+        "lastUpdated": "2026-12-30T19:50:04.9463744",
         "marketType": "Gas",
         "displayName": "TTF GAS Fut"
       },
@@ -42,13 +42,13 @@
         "series": "BRENT_CRUDE_USD",
         "seriesDescription": "spot_price",
         "units": "USD/bbl",
-        "currentPrice": 85.41,
+        "currentPrice": 85.5,
         "currentPeriod": "2026-12-30T00:00:00",
-        "previousPrice": 86.87,
+        "previousPrice": 86.86,
         "previousPeriod": null,
-        "nominalDifference": -1.46,
-        "percentageDifference": -1.68,
-        "lastUpdated": "2026-12-30T19:00:04.774834",
+        "nominalDifference": -1.36,
+        "percentageDifference": -1.57,
+        "lastUpdated": "2026-12-30T19:50:04.1379328",
         "marketType": "Oil",
         "displayName": "BRENT"
       },
@@ -58,13 +58,13 @@
         "series": "WTI_USD",
         "seriesDescription": "spot_price",
         "units": "USD/bbl",
-        "currentPrice": 77.06,
+        "currentPrice": 77.43,
         "currentPeriod": "2026-12-30T00:00:00",
         "previousPrice": 78.73,
         "previousPeriod": null,
-        "nominalDifference": -1.67,
-        "percentageDifference": -2.12,
-        "lastUpdated": "2026-12-30T19:00:02.5332048",
+        "nominalDifference": -1.3,
+        "percentageDifference": -1.65,
+        "lastUpdated": "2026-12-30T19:50:03.689356",
         "marketType": "Oil",
         "displayName": "WTI"
       }
@@ -90,7 +90,7 @@
         "fechaUltimaModificacion": "2026-12-29T18:07:43"
       }
     ],
-    "fetched_at": "2026-12-30T22:08:36+00:00"
+    "fetched_at": "2026-12-31T00:30:17+00:00"
   },
   "errors": null
 }
