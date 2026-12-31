@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T23:58:26+00:00",
+  "generated_at": "2026-12-31T12:51:35+00:00",
   "source": "TGN ABII — Estado del Sistema",
-  "source_date": "30/12/2026",
+  "source_date": "31/12/2026",
   "data": [
     {
       "Día Operativo": "Wed Apr 29 00:00:00 ART 2026",
@@ -2210,17 +2210,26 @@
     },
     {
       "Día Operativo": "Wed Dec 30 00:00:00 ART 2026",
+      "Actual": "130659670",
+      "Equilibrio": "133000000",
+      "Desbalance del sistema": "2340330",
+      "Desbalance porcentual": "2.56",
+      "Estado": "NORMAL",
+      "fecha": "2026-12-30"
+    },
+    {
+      "Día Operativo": "Thu Dec 31 00:00:00 ART 2026",
       "Actual": "133000000",
       "Equilibrio": "133000000",
       "Desbalance del sistema": "0",
       "Desbalance porcentual": "0.0",
       "Estado": "NORMAL",
-      "fecha": "2026-12-30"
+      "fecha": "2026-12-31"
     }
   ],
   "query": {
-    "desde": "26/12/2026",
-    "hasta": "30/12/2026",
+    "desde": "27/12/2026",
+    "hasta": "31/12/2026",
     "gasoducto": "TODOS"
   },
   "headers": [
