@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:52:56+00:00",
+  "generated_at": "2027-01-01T00:32:53+00:00",
   "source": "Open-Meteo API (Buenos Aires)",
   "source_date": "2026-12-31",
   "data": {
@@ -18,33 +18,33 @@
       },
       {
         "fecha": "2027-01-02",
-        "temp_max": 27.8,
-        "temp_min": 20.6,
-        "temp_prom": 24.2
+        "temp_max": 27.4,
+        "temp_min": 20.9,
+        "temp_prom": 24.1
       },
       {
         "fecha": "2027-01-03",
-        "temp_max": 28.8,
-        "temp_min": 21.3,
-        "temp_prom": 25.1
+        "temp_max": 28.2,
+        "temp_min": 21.2,
+        "temp_prom": 24.7
       },
       {
         "fecha": "2027-01-04",
-        "temp_max": 30.9,
-        "temp_min": 22.1,
-        "temp_prom": 26.5
+        "temp_max": 30.4,
+        "temp_min": 23.5,
+        "temp_prom": 26.9
       },
       {
         "fecha": "2027-01-05",
-        "temp_max": 29.7,
-        "temp_min": 23.6,
-        "temp_prom": 26.6
+        "temp_max": 28.7,
+        "temp_min": 23.9,
+        "temp_prom": 26.3
       },
       {
         "fecha": "2027-01-06",
-        "temp_max": 29.4,
+        "temp_max": 29.6,
         "temp_min": 23.6,
-        "temp_prom": 26.5
+        "temp_prom": 26.6
       },
       {
         "fecha": "2027-01-07",
