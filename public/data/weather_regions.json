@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:16:22+00:00",
+  "generated_at": "2027-01-02T00:42:16+00:00",
   "source": "Open-Meteo API (multi-ciudad)",
   "source_date": "2027-01-01",
   "data": [
@@ -18,39 +18,39 @@
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 27.9,
+          "temp_max": 28.5,
           "temp_min": 21.0,
-          "temp_prom": 24.4
+          "temp_prom": 24.8
         },
         {
           "fecha": "2027-01-03",
-          "temp_max": 28.5,
-          "temp_min": 21.5,
-          "temp_prom": 25.0
+          "temp_max": 29.1,
+          "temp_min": 21.4,
+          "temp_prom": 25.2
         },
         {
           "fecha": "2027-01-04",
-          "temp_max": 29.9,
-          "temp_min": 23.9,
-          "temp_prom": 26.9
+          "temp_max": 29.4,
+          "temp_min": 22.9,
+          "temp_prom": 26.1
         },
         {
           "fecha": "2027-01-05",
-          "temp_max": 28.2,
-          "temp_min": 23.1,
-          "temp_prom": 25.6
+          "temp_max": 28.5,
+          "temp_min": 23.7,
+          "temp_prom": 26.1
         },
         {
           "fecha": "2027-01-06",
-          "temp_max": 28.3,
-          "temp_min": 23.1,
-          "temp_prom": 25.7
+          "temp_max": 28.7,
+          "temp_min": 23.7,
+          "temp_prom": 26.2
         },
         {
           "fecha": "2027-01-07",
-          "temp_max": 28.4,
+          "temp_max": 26.9,
           "temp_min": 21.4,
-          "temp_prom": 24.9
+          "temp_prom": 24.1
         },
         {
           "fecha": "2027-01-08",
@@ -111,39 +111,39 @@
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 27.7,
-          "temp_min": 18.8,
-          "temp_prom": 23.2
-        },
-        {
-          "fecha": "2027-01-03",
-          "temp_max": 26.9,
-          "temp_min": 19.9,
+          "temp_max": 27.8,
+          "temp_min": 18.9,
           "temp_prom": 23.4
         },
         {
+          "fecha": "2027-01-03",
+          "temp_max": 27.5,
+          "temp_min": 20.0,
+          "temp_prom": 23.8
+        },
+        {
           "fecha": "2027-01-04",
-          "temp_max": 30.3,
-          "temp_min": 20.8,
+          "temp_max": 29.8,
+          "temp_min": 21.4,
           "temp_prom": 25.6
         },
         {
           "fecha": "2027-01-05",
-          "temp_max": 31.7,
-          "temp_min": 22.7,
-          "temp_prom": 27.2
+          "temp_max": 31.4,
+          "temp_min": 22.3,
+          "temp_prom": 26.9
         },
         {
           "fecha": "2027-01-06",
-          "temp_max": 31.7,
-          "temp_min": 23.3,
-          "temp_prom": 27.5
+          "temp_max": 32.0,
+          "temp_min": 23.5,
+          "temp_prom": 27.8
         },
         {
           "fecha": "2027-01-07",
           "temp_max": 31.1,
-          "temp_min": 22.7,
-          "temp_prom": 26.9
+          "temp_min": 22.3,
+          "temp_prom": 26.7
         },
         {
           "fecha": "2027-01-08",
@@ -204,39 +204,39 @@
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 30.1,
-          "temp_min": 18.3,
-          "temp_prom": 24.2
+          "temp_max": 29.3,
+          "temp_min": 18.1,
+          "temp_prom": 23.7
         },
         {
           "fecha": "2027-01-03",
-          "temp_max": 31.4,
-          "temp_min": 19.9,
+          "temp_max": 30.9,
+          "temp_min": 20.3,
           "temp_prom": 25.6
         },
         {
           "fecha": "2027-01-04",
-          "temp_max": 32.9,
-          "temp_min": 20.9,
-          "temp_prom": 26.9
+          "temp_max": 31.9,
+          "temp_min": 20.5,
+          "temp_prom": 26.2
         },
         {
           "fecha": "2027-01-05",
-          "temp_max": 34.3,
-          "temp_min": 21.8,
-          "temp_prom": 28.0
+          "temp_max": 33.7,
+          "temp_min": 21.0,
+          "temp_prom": 27.4
         },
         {
           "fecha": "2027-01-06",
-          "temp_max": 31.4,
-          "temp_min": 21.0,
-          "temp_prom": 26.2
+          "temp_max": 29.9,
+          "temp_min": 20.5,
+          "temp_prom": 25.2
         },
         {
           "fecha": "2027-01-07",
           "temp_max": 29.2,
-          "temp_min": 20.4,
-          "temp_prom": 24.8
+          "temp_min": 20.1,
+          "temp_prom": 24.6
         },
         {
           "fecha": "2027-01-08",
@@ -291,45 +291,45 @@
       "forecast": [
         {
           "fecha": "2027-01-01",
-          "temp_max": 27.4,
+          "temp_max": 27.5,
           "temp_min": 17.0,
           "temp_prom": 22.2
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 28.3,
-          "temp_min": 19.2,
-          "temp_prom": 23.8
+          "temp_max": 27.8,
+          "temp_min": 19.3,
+          "temp_prom": 23.6
         },
         {
           "fecha": "2027-01-03",
           "temp_max": 27.9,
-          "temp_min": 20.8,
+          "temp_min": 20.9,
           "temp_prom": 24.4
         },
         {
           "fecha": "2027-01-04",
-          "temp_max": 30.3,
+          "temp_max": 30.2,
           "temp_min": 21.7,
-          "temp_prom": 26.0
+          "temp_prom": 25.9
         },
         {
           "fecha": "2027-01-05",
-          "temp_max": 31.6,
-          "temp_min": 23.3,
-          "temp_prom": 27.5
+          "temp_max": 31.4,
+          "temp_min": 23.0,
+          "temp_prom": 27.2
         },
         {
           "fecha": "2027-01-06",
-          "temp_max": 31.7,
-          "temp_min": 22.6,
-          "temp_prom": 27.1
+          "temp_max": 32.3,
+          "temp_min": 24.1,
+          "temp_prom": 28.2
         },
         {
           "fecha": "2027-01-07",
-          "temp_max": 30.4,
+          "temp_max": 29.9,
           "temp_min": 23.0,
-          "temp_prom": 26.7
+          "temp_prom": 26.4
         },
         {
           "fecha": "2027-01-08",
@@ -384,45 +384,45 @@
       "forecast": [
         {
           "fecha": "2027-01-01",
-          "temp_max": 31.2,
+          "temp_max": 31.4,
           "temp_min": 18.8,
-          "temp_prom": 25.0
+          "temp_prom": 25.1
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 32.1,
-          "temp_min": 20.3,
-          "temp_prom": 26.2
-        },
-        {
-          "fecha": "2027-01-03",
-          "temp_max": 31.4,
-          "temp_min": 19.6,
+          "temp_max": 31.3,
+          "temp_min": 19.7,
           "temp_prom": 25.5
         },
         {
-          "fecha": "2027-01-04",
-          "temp_max": 30.3,
-          "temp_min": 19.4,
+          "fecha": "2027-01-03",
+          "temp_max": 30.6,
+          "temp_min": 19.1,
           "temp_prom": 24.9
         },
         {
+          "fecha": "2027-01-04",
+          "temp_max": 29.5,
+          "temp_min": 19.4,
+          "temp_prom": 24.4
+        },
+        {
           "fecha": "2027-01-05",
-          "temp_max": 33.2,
-          "temp_min": 21.1,
-          "temp_prom": 27.2
+          "temp_max": 33.0,
+          "temp_min": 21.2,
+          "temp_prom": 27.1
         },
         {
           "fecha": "2027-01-06",
-          "temp_max": 32.6,
-          "temp_min": 20.1,
-          "temp_prom": 26.4
+          "temp_max": 31.7,
+          "temp_min": 20.6,
+          "temp_prom": 26.1
         },
         {
           "fecha": "2027-01-07",
           "temp_max": 28.3,
-          "temp_min": 17.8,
-          "temp_prom": 23.1
+          "temp_min": 18.6,
+          "temp_prom": 23.5
         },
         {
           "fecha": "2027-01-08",
@@ -477,39 +477,39 @@
       "forecast": [
         {
           "fecha": "2027-01-01",
-          "temp_max": 35.2,
+          "temp_max": 35.0,
           "temp_min": 19.0,
-          "temp_prom": 27.1
+          "temp_prom": 27.0
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 36.3,
-          "temp_min": 21.0,
-          "temp_prom": 28.6
+          "temp_max": 36.1,
+          "temp_min": 22.5,
+          "temp_prom": 29.3
         },
         {
           "fecha": "2027-01-03",
-          "temp_max": 32.6,
-          "temp_min": 20.5,
-          "temp_prom": 26.6
+          "temp_max": 32.3,
+          "temp_min": 20.4,
+          "temp_prom": 26.3
         },
         {
           "fecha": "2027-01-04",
-          "temp_max": 34.9,
-          "temp_min": 17.8,
+          "temp_max": 34.3,
+          "temp_min": 18.6,
           "temp_prom": 26.4
         },
         {
           "fecha": "2027-01-05",
-          "temp_max": 38.5,
-          "temp_min": 23.3,
-          "temp_prom": 30.9
+          "temp_max": 38.1,
+          "temp_min": 23.0,
+          "temp_prom": 30.6
         },
         {
           "fecha": "2027-01-06",
-          "temp_max": 33.2,
-          "temp_min": 22.4,
-          "temp_prom": 27.8
+          "temp_max": 30.4,
+          "temp_min": 21.9,
+          "temp_prom": 26.1
         },
         {
           "fecha": "2027-01-07",
@@ -570,45 +570,45 @@
       "forecast": [
         {
           "fecha": "2027-01-01",
-          "temp_max": 29.2,
+          "temp_max": 29.7,
           "temp_min": 14.7,
-          "temp_prom": 21.9
+          "temp_prom": 22.2
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 32.6,
-          "temp_min": 19.7,
-          "temp_prom": 26.1
+          "temp_max": 32.8,
+          "temp_min": 20.4,
+          "temp_prom": 26.6
         },
         {
           "fecha": "2027-01-03",
-          "temp_max": 29.6,
-          "temp_min": 19.9,
-          "temp_prom": 24.8
+          "temp_max": 28.6,
+          "temp_min": 20.2,
+          "temp_prom": 24.4
         },
         {
           "fecha": "2027-01-04",
-          "temp_max": 28.1,
-          "temp_min": 18.5,
-          "temp_prom": 23.3
+          "temp_max": 27.8,
+          "temp_min": 18.0,
+          "temp_prom": 22.9
         },
         {
           "fecha": "2027-01-05",
-          "temp_max": 33.4,
-          "temp_min": 22.2,
-          "temp_prom": 27.8
+          "temp_max": 33.0,
+          "temp_min": 21.4,
+          "temp_prom": 27.2
         },
         {
           "fecha": "2027-01-06",
-          "temp_max": 29.4,
-          "temp_min": 22.1,
-          "temp_prom": 25.8
+          "temp_max": 32.9,
+          "temp_min": 21.2,
+          "temp_prom": 27.0
         },
         {
           "fecha": "2027-01-07",
-          "temp_max": 29.8,
+          "temp_max": 30.5,
           "temp_min": 18.9,
-          "temp_prom": 24.4
+          "temp_prom": 24.7
         },
         {
           "fecha": "2027-01-08",
@@ -663,45 +663,45 @@
       "forecast": [
         {
           "fecha": "2027-01-01",
-          "temp_max": 31.7,
+          "temp_max": 31.8,
           "temp_min": 13.2,
-          "temp_prom": 22.4
+          "temp_prom": 22.5
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 32.9,
-          "temp_min": 19.0,
-          "temp_prom": 25.9
+          "temp_max": 32.7,
+          "temp_min": 18.8,
+          "temp_prom": 25.8
         },
         {
           "fecha": "2027-01-03",
-          "temp_max": 33.8,
-          "temp_min": 17.4,
-          "temp_prom": 25.6
+          "temp_max": 33.5,
+          "temp_min": 17.0,
+          "temp_prom": 25.2
         },
         {
           "fecha": "2027-01-04",
-          "temp_max": 33.7,
-          "temp_min": 19.6,
-          "temp_prom": 26.7
+          "temp_max": 33.1,
+          "temp_min": 20.0,
+          "temp_prom": 26.6
         },
         {
           "fecha": "2027-01-05",
-          "temp_max": 30.5,
-          "temp_min": 17.7,
-          "temp_prom": 24.1
+          "temp_max": 30.9,
+          "temp_min": 18.2,
+          "temp_prom": 24.5
         },
         {
           "fecha": "2027-01-06",
           "temp_max": 23.4,
-          "temp_min": 15.0,
-          "temp_prom": 19.2
+          "temp_min": 13.9,
+          "temp_prom": 18.6
         },
         {
           "fecha": "2027-01-07",
           "temp_max": 21.9,
-          "temp_min": 11.8,
-          "temp_prom": 16.9
+          "temp_min": 11.1,
+          "temp_prom": 16.5
         },
         {
           "fecha": "2027-01-08",
@@ -762,39 +762,39 @@
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 26.2,
-          "temp_min": 18.4,
-          "temp_prom": 22.3
+          "temp_max": 25.7,
+          "temp_min": 18.5,
+          "temp_prom": 22.1
         },
         {
           "fecha": "2027-01-03",
-          "temp_max": 26.0,
+          "temp_max": 26.4,
           "temp_min": 17.6,
-          "temp_prom": 21.8
+          "temp_prom": 22.0
         },
         {
           "fecha": "2027-01-04",
-          "temp_max": 25.6,
+          "temp_max": 24.9,
           "temp_min": 17.2,
-          "temp_prom": 21.4
+          "temp_prom": 21.0
         },
         {
           "fecha": "2027-01-05",
-          "temp_max": 28.2,
-          "temp_min": 17.4,
-          "temp_prom": 22.8
+          "temp_max": 28.3,
+          "temp_min": 17.5,
+          "temp_prom": 22.9
         },
         {
           "fecha": "2027-01-06",
-          "temp_max": 27.5,
-          "temp_min": 18.9,
-          "temp_prom": 23.2
+          "temp_max": 27.8,
+          "temp_min": 19.3,
+          "temp_prom": 23.6
         },
         {
           "fecha": "2027-01-07",
-          "temp_max": 28.0,
-          "temp_min": 17.9,
-          "temp_prom": 22.9
+          "temp_max": 29.2,
+          "temp_min": 17.8,
+          "temp_prom": 23.5
         },
         {
           "fecha": "2027-01-08",
@@ -849,45 +849,45 @@
       "forecast": [
         {
           "fecha": "2027-01-01",
-          "temp_max": 28.9,
+          "temp_max": 28.8,
           "temp_min": 19.1,
           "temp_prom": 24.0
         },
         {
           "fecha": "2027-01-02",
-          "temp_max": 28.1,
-          "temp_min": 21.3,
-          "temp_prom": 24.7
+          "temp_max": 27.1,
+          "temp_min": 21.2,
+          "temp_prom": 24.1
         },
         {
           "fecha": "2027-01-03",
-          "temp_max": 25.8,
-          "temp_min": 21.2,
-          "temp_prom": 23.5
+          "temp_max": 26.4,
+          "temp_min": 20.9,
+          "temp_prom": 23.6
         },
         {
           "fecha": "2027-01-04",
-          "temp_max": 29.1,
-          "temp_min": 20.4,
+          "temp_max": 29.0,
+          "temp_min": 20.5,
           "temp_prom": 24.8
         },
         {
           "fecha": "2027-01-05",
-          "temp_max": 29.9,
+          "temp_max": 29.8,
           "temp_min": 21.0,
           "temp_prom": 25.4
         },
         {
           "fecha": "2027-01-06",
-          "temp_max": 29.0,
-          "temp_min": 22.0,
-          "temp_prom": 25.5
+          "temp_max": 30.1,
+          "temp_min": 21.9,
+          "temp_prom": 26.0
         },
         {
           "fecha": "2027-01-07",
           "temp_max": 28.5,
-          "temp_min": 21.1,
-          "temp_prom": 24.8
+          "temp_min": 20.5,
+          "temp_prom": 24.5
         },
         {
           "fecha": "2027-01-08",

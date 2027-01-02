@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:18:33+00:00",
+  "generated_at": "2027-01-02T00:45:29+00:00",
   "source": "MEGSA public API (megsa.ar/api)",
   "source_date": null,
   "data": {
@@ -16,7 +16,7 @@
         "previousPeriod": null,
         "nominalDifference": -0.06,
         "percentageDifference": -2.17,
-        "lastUpdated": "2027-01-01T19:10:06.0950748",
+        "lastUpdated": "2027-01-01T19:50:07.0529227",
         "marketType": "Gas",
         "displayName": "NAT GAS"
       },
@@ -32,7 +32,7 @@
         "previousPeriod": null,
         "nominalDifference": -0.2,
         "percentageDifference": -0.3,
-        "lastUpdated": "2027-01-01T19:10:06.5204902",
+        "lastUpdated": "2027-01-01T19:50:07.4647565",
         "marketType": "Gas",
         "displayName": "TTF GAS Fut"
       },
@@ -44,11 +44,11 @@
         "units": "USD/bbl",
         "currentPrice": 90.26,
         "currentPeriod": "2027-01-01T00:00:00",
-        "previousPrice": 90.15,
+        "previousPrice": 90.26,
         "previousPeriod": null,
-        "nominalDifference": 0.11,
-        "percentageDifference": 0.12,
-        "lastUpdated": "2027-01-01T19:10:05.726542",
+        "nominalDifference": 0.0,
+        "percentageDifference": 0.0,
+        "lastUpdated": "2027-01-01T19:50:06.641056",
         "marketType": "Oil",
         "displayName": "BRENT"
       },
@@ -64,7 +64,7 @@
         "previousPeriod": null,
         "nominalDifference": 0.01,
         "percentageDifference": 0.01,
-        "lastUpdated": "2027-01-01T19:10:05.0574633",
+        "lastUpdated": "2027-01-01T19:50:06.1773128",
         "marketType": "Oil",
         "displayName": "WTI"
       }
@@ -90,7 +90,7 @@
         "fechaUltimaModificacion": "2026-12-29T18:07:43"
       }
     ],
-    "fetched_at": "2027-01-01T22:18:33+00:00"
+    "fetched_at": "2027-01-02T00:45:29+00:00"
   },
   "errors": null
 }
